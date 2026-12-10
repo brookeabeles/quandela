@@ -37,17 +37,11 @@ from phasecraft.lib.saddles.krawczyk_p1_roots import (
     numerical_jacobian,
 )
 from phasecraft.lib.angles.optimal_angles import optimal_angles
+from phasecraft.lib.paths import patched_gbs_path
 from phasecraft.lib.saddles.picard_lefschetz import compute_phi, detect_stokes_pairs
 from phasecraft.lib.saddles.saddle_traits import complex_to_real_vector
 
-_PATCHED_PATH = (
-    REPO_ROOT
-    / "phasecraft"
-    / "lib"
-    / "ksat"
-    / "variants"
-    / "generalized_binomial_sum.PATCHED.py"
-)
+_PATCHED_PATH = patched_gbs_path()
 _KSAT_LIB = _PATCHED_PATH.parent.parent
 _PATCHED_SPEC = importlib.util.spec_from_file_location(
     "phasecraft._generalized_binomial_sum_patched",
