@@ -1,48 +1,42 @@
-# phasecraft
+# Phasecraft Research
 
-BM24 / LR-QAOA simulation, saddle certification, and experiment pipelines.
+Research software for studying random k-SAT with the quantum approximate
+optimization algorithm (QAOA). Phasecraft revisits the analysis of Boulebnane
+and Montanaro (BM24) through finite-size simulation and certified saddle-point
+calculations. The scaling experiments use linear-ramp QAOA (LR-QAOA).
 
-## Layout
+## Quick start
 
-```
-phasecraft/
-  lib/           # importable library code
-  experiments/   # runnable study scripts & notebooks
-  docs/          # research/thesis navigation notes
-  results/       # generated artifacts (JSON, PNG, logs)
-  shims/         # legacy CLI implementations
-  *.py           # thin compatibility re-exports at package root
-```
-
-| Path | Purpose |
-|------|---------|
-| `lib/angles/` | Optimal QAOA angles |
-| `lib/ksat/` | Exact k-SAT sums; `variants/generalized_binomial_sum.PATCHED.py` is the equation set used in production |
-| `lib/saddles/` | z-Krawczyk, Picard–Lefschetz; `variants/krawczyk_p1_roots_fix.py` |
-| `lib/certificates/` | Proof / certificate wording |
-| `lib/sim/` | `bm24_qaoa_sim.py`, `bm24_run_io.py` |
-| `lib/paths.py` | Canonical paths (`bm24_runs_dir()`, `patched_gbs_path()`, …) |
-| `docs/organization.md` | Working map for BM24 research, result curation, and thesis evidence |
-| `experiments/lr_scaling/` | LR trainer, sweep, notebooks |
-| `experiments/w_saddle/` | w-coordinate Krawczyk pipeline |
-| `experiments/bm24_saddle_audit_p1/` | p=1 saddle audit |
-| `results/bm24_runs/` | LR benchmark outputs (`MM-DD/runN/`; `bm24_runs` → symlink) |
-| `results/w_saddle_runs/` | w-saddle `runN/` folders |
-| `results/bm24_saddle_audit_p1/` | Audit run outputs |
-| `results/archive/` | Legacy flat outputs, `og_krawczyk_data/`, unused helpers |
-
-## Commands (from repo root `Quandela/`)
+From this directory, use Python 3.10 or newer.
 
 ```bash
-python phasecraft/train_lr_notebook_protocol.py --depth 14 --seed 27
-python phasecraft/bm24_qaoa_sim.py --benchmark --help
-python -m phasecraft.w_saddle pipeline --preset r1-neg-gamma --plots
-python -m phasecraft.bm24_saddle_audit_p1.audit --help
-make -f phasecraft/experiments/w_saddle/Makefile.w_saddle pipeline
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
+python -m pytest
 ```
 
-Notebook: `experiments/lr_scaling/notebooks/LR_QAOA_benchmark.ipynb`
+The installed commands provide entry points to the experiment pipelines.
 
-## Compatibility
+```bash
+phasecraft-lr --help
+phasecraft-z-saddle --help
+phasecraft-w-saddle --help
+```
 
-Root modules (`optimal_angles.py`, `bm24_qaoa_sim.py`, …) re-export canonical code under `lib/` or `shims/` so existing imports and shell habits keep working. Prefer `from phasecraft.lib...` in new code.
+## Explore the research
+
+| Area | Start here |
+| --- | --- |
+| LR-QAOA training and scaling | [Experiment code](experiments/lr_scaling/) · [Benchmark notebook](experiments/lr_scaling/notebooks/LR_QAOA_benchmark.ipynb) |
+| Depth-one z-saddle audit | [Audit guide](experiments/bm24_saddle_audit_p1/README.md) · [Run index](results/bm24_saddle_audit_p1/RUN_INDEX.md) |
+| Saddle certification in (u, w) coordinates | [Workflow guide](experiments/w_saddle/README.md) |
+| Simulation and numerical methods | [Reusable library](lib/) |
+| Reading notes and thesis evidence | [BM24 reading notes](docs/bm24_reading_notes.md) · [Thesis claim ledger](docs/thesis_claim_ledger.md) |
+
+This is an active research workspace. The [results guide](results/README.md)
+indexes experiment outputs, and the [curation notes](docs/result_curation.md)
+explain how figures are selected as thesis evidence. Use the claim ledger to
+check which conclusions the results support.
+
+See [Contributing](CONTRIBUTING.md) for development and reproducibility guidance.

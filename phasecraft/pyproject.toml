@@ -1,0 +1,91 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phasecraft-research"
+version = "0.1.0"
+description = "BM24 and LR-QAOA simulation, saddle certification, and research pipelines"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.7",
+  "mpmath>=1.3",
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "ruff>=0.6",
+]
+gpu = [
+  "numba>=0.58",
+]
+
+[project.scripts]
+phasecraft-lr = "phasecraft.experiments.lr_scaling.cli:main"
+phasecraft-w-saddle = "phasecraft.w_saddle.cli:main"
+phasecraft-z-saddle = "phasecraft.bm24_saddle_audit_p1.audit:main"
+
+[tool.setuptools]
+packages = [
+  "phasecraft",
+  "phasecraft.lib",
+  "phasecraft.lib.angles",
+  "phasecraft.lib.certificates",
+  "phasecraft.lib.gpu",
+  "phasecraft.lib.ksat",
+  "phasecraft.lib.ksat.variants",
+  "phasecraft.lib.saddles",
+  "phasecraft.lib.saddles.variants",
+  "phasecraft.lib.sim",
+  "phasecraft.experiments",
+  "phasecraft.experiments.bm24_saddle_audit_p1",
+  "phasecraft.experiments.bm24_saddle_audit_p1.archive",
+  "phasecraft.experiments.lr_scaling",
+  "phasecraft.experiments.lr_scaling.archive",
+  "phasecraft.experiments.lr_scaling.gpu",
+  "phasecraft.experiments.variance_scaling",
+  "phasecraft.experiments.w_saddle",
+  "phasecraft.bm24_saddle_audit_p1",
+  "phasecraft.w_saddle",
+]
+
+[tool.setuptools.package-dir]
+phasecraft = "."
+"phasecraft.lib" = "lib"
+"phasecraft.lib.angles" = "lib/angles"
+"phasecraft.lib.certificates" = "lib/certificates"
+"phasecraft.lib.gpu" = "lib/gpu"
+"phasecraft.lib.ksat" = "lib/ksat"
+"phasecraft.lib.ksat.variants" = "lib/ksat/variants"
+"phasecraft.lib.saddles" = "lib/saddles"
+"phasecraft.lib.saddles.variants" = "lib/saddles/variants"
+"phasecraft.lib.sim" = "lib/sim"
+"phasecraft.experiments" = "experiments"
+"phasecraft.experiments.bm24_saddle_audit_p1" = "experiments/bm24_saddle_audit_p1"
+"phasecraft.experiments.bm24_saddle_audit_p1.archive" = "experiments/bm24_saddle_audit_p1/archive"
+"phasecraft.experiments.lr_scaling" = "experiments/lr_scaling"
+"phasecraft.experiments.lr_scaling.archive" = "experiments/lr_scaling/archive"
+"phasecraft.experiments.lr_scaling.gpu" = "experiments/lr_scaling/gpu"
+"phasecraft.experiments.variance_scaling" = "experiments/variance_scaling"
+"phasecraft.experiments.w_saddle" = "experiments/w_saddle"
+"phasecraft.bm24_saddle_audit_p1" = "experiments/bm24_saddle_audit_p1"
+"phasecraft.w_saddle" = "experiments/w_saddle"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "experiments/lr_scaling/test_find_p_eff_hardware.py"]
+pythonpath = [".."]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+extend-exclude = [
+  "results",
+  "archive",
+  "tmp",
+]
