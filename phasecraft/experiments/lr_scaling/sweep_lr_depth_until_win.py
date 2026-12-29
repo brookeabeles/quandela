@@ -15,8 +15,7 @@ Use ``--stop-criterion per-n`` for the older pointwise rule
 
 Example (notebook-like test window)::
 
-    cd /Users/b/Quandela
-    caffeinate -dimsu python phasecraft/sweep_lr_depth_until_win.py \\
+    python phasecraft/experiments/lr_scaling/sweep_lr_depth_until_win.py \\
       --depth-min 2 --depth-max 30 \\
       --n-min 18 --n-max 21 --k 8 --r 176.54 \\
       --test-size 100 --seed 27 \\
@@ -25,9 +24,9 @@ Example (notebook-like test window)::
 Eval-only (angles already trained; no retraining)::
 
     # Angles from notebook JSON trace and/or lr_train_optimal_angles.txt
-    python phasecraft/sweep_lr_depth_until_win.py \\
+    python phasecraft/experiments/lr_scaling/sweep_lr_depth_until_win.py \\
       --skip-train \\
-      --angles-json phasecraft/bm24_runs/05-26_1944-efficient-scaling.json \\
+      --angles-json phasecraft/results/bm24_runs/05-older-runs/05-26/run1/05-26_1944-efficient-scaling.json \\
       --depth-min 2 --depth-max 10 \\
       --n-min 12 --n-max 20 --test-size 200 --seed 27
 """

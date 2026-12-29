@@ -225,7 +225,7 @@ fig.suptitle(
     fontsize=11,
 )
 plt.tight_layout(rect=[0, 0, 0.92, 0.98])
-fig.savefig(summary_path, dpi=150, bbox_inches="tight")
+fig.savefig(summary_path_layers, dpi=150, bbox_inches="tight")
 plt.close(fig)
 
 print(f"\nDone. Universality *layer* summary figure saved to {summary_path_layers}")

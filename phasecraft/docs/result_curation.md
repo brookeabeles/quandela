@@ -1,6 +1,7 @@
 # Result Curation
 
-`results/best/` is for thesis-ready artifacts, not merely good-looking plots.
+The [selected plots](../results/best/) include historical comparisons.
+Use the [evidence guide](thesis_claim_ledger.md) for the front-page data and fits.
 
 ## Promotion Rule
 
@@ -13,7 +14,7 @@ Promote a file into `results/best/` only when it has:
 
 ## Keeping Curated Train Plots Fresh
 
-The managed LR-scaling train plots in `results/best/` should be regenerated
+From the `phasecraft/` directory, the managed LR-scaling train plots in `results/best/` should be regenerated
 from their source JSONs whenever the original run or shared classical baseline
 changes:
 
@@ -38,18 +39,12 @@ For the first three files, the WalkSAT / WalkSATlm lines are the same because
 the eval window is `n=12-18`. The `train16...n14-18` plot intentionally refits
 both LR and classical slopes on `n=14-18`, so its lines differ.
 
-## Current Curated Files
+## Source runs
 
-| File | Source run/script | Supports | Notes |
-|------|-------------------|----------|-------|
-| `results/best/angle-variance-average.png` | TODO | TODO | Add provenance before using in thesis. |
-| `results/best/gamma_vs_exponents.png` | TODO | TODO | Add provenance before using in thesis. |
-
-## Artifact Classes
-
-| Class | Goes where | Example |
-|-------|------------|---------|
-| Raw run output | Pipeline-specific `results/<pipeline>/...` | JSON, CSV, logs, intermediate plots |
-| Curated output | `results/best/` | Final thesis figure or table |
-| Historical reference | `results/archive/` | Legacy outputs kept for comparison |
-| Partial run | `_archive_partial/` under the relevant pipeline | Aborted or sanity-only runs |
+The [plot synchronization script](../experiments/lr_scaling/sync_best.py)
+maps the first two figures to [seed 0](../results/bm24_runs/multi_seed_ctyp_cann/06-24/run1/)
+and [seed 42](../results/bm24_runs/multi_seed_ctyp_cann/06-24/run2/).
+The other two use the [16-variable training run](../results/bm24_runs/06-09/run4/).
+All four use the [shared classical baseline](../results/bm24_runs/06-10/run1/scaling-tn14.json).
+The script only manages these four plots. Check other files against their
+source runs before using them as evidence.

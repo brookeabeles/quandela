@@ -1,4 +1,4 @@
-"""
+r"""
 Probe whether a direct bound of the form
 
     |R(k0) - 1|  \lesssim  C * Frobenius_tail^alpha

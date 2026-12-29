@@ -1,9 +1,9 @@
-# LR-QAOA depth scaling benchmark — workflow handoff for external review
+# Historical LR-QAOA benchmark protocol
 
-**Purpose:** Single document to upload to Claude (or similar) instead of many large repo files.  
-**Snapshot date:** 2026-05-25. **Do not treat as live source** — originals may change during runs.
-
----
+This snapshot describes the 25 May 2026 comparison between training
+objectives. For the current workflow, see the [experiment guide](../phasecraft/)
+and the [fixed-size training code](../phasecraft/experiments/lr_scaling/train_lr_fixed_n.py).
+The protocol below predates the [front-page analysis](../phasecraft/docs/thesis_claim_ledger.md).
 
 ## 1. Goal of the experiment
 
@@ -14,7 +14,7 @@ Produce the plot **log₂ slope of median(1/p_succ) vs n** as a function of **QA
 
 **Primary entry point:** `phasecraft/experiments/lr_scaling/notebooks/LR_QAOA_benchmark.ipynb` (Run All from that notebook directory, or with repo root on `sys.path`).
 
-**Archived legacy copy (do not use for new runs):** `phasecraft/experiments/lr_scaling/notebooks/archive/LR_QAOA_benchmark_efficient_legacy_root_copy.ipynb` — former package-root notebook; kept for reference only.
+**Archived legacy copy (do not use for new runs):** `phasecraft/experiments/lr_scaling/notebooks/archive/LR_QAOA_benchmark_efficient.ipynb` — former package-root notebook; kept for reference only.
 
 **Outputs:** `phasecraft/bm24_runs/{MM-DD_HHMM}-efficient-scaling.{json,png}` (symlink to `phasecraft/results/bm24_runs/`)
 
@@ -25,18 +25,15 @@ Produce the plot **log₂ slope of median(1/p_succ) vs n** as a function of **QA
 | Priority | File | Role |
 |----------|------|------|
 | **Must understand** | `experiments/lr_scaling/notebooks/LR_QAOA_benchmark.ipynb` | Orchestrator: CFG, dataset, classical once, train per depth, eval, plot |
-| **Archived legacy** | `experiments/lr_scaling/notebooks/archive/LR_QAOA_benchmark_efficient_legacy_root_copy.ipynb` | Former package-root notebook; reference only |
+| **Archived legacy** | `experiments/lr_scaling/notebooks/archive/LR_QAOA_benchmark_efficient.ipynb` | Former package-root notebook; reference only |
 | **Must understand** | `train_lr_notebook_protocol.py` (~1044 lines, **v2**) | Train `(delta_gamma, delta_beta)` minimizing slope of ln(median 1/p) on proxy n |
 | **Compare / A/B** | `train_lr_notebook_protocol_legacy.py` (~534 lines) | Old trainer: maximize mean p_succ @ train_n; grid + 1× COBYLA every depth |
 | **Simulator** | `bm24_qaoa_sim.py` (~2012 lines) | `run_qaoa`, `make_lr_angles`, `per_instance_success_probability`, `--benchmark` CLI |
 | **Small util** | `bm24_run_io.py` | `make_run_stem("efficient-scaling")` for output filenames |
 | **Alternate sweep** | `sweep_lr_depth_until_win.py` | CLI depth sweep; supports `--skip-train` from angle log |
-| **Reference runs** | `bm24_runs/05-20_1337-efficient-scaling.{json,png}` | Legacy protocol, seed=27, p=2..29, smooth high-p curve |
+| **Reference runs** | `results/bm24_runs/05-older-runs/05-20/run1/05-20_1337-efficient-scaling.{json,png}` | Legacy protocol, seed=27, p=2..29, smooth high-p curve |
 | **Reference runs** | `bm24_runs/05-25_2030-efficient-scaling.png` | v2 + `skip_grid_if_warm_start=True`; cliff at p≥7 (bad) |
-| **Original notebooks** | `Final  LR QAOA vs QAOA vs walksat .ipynb`, `Final  OG LR QAOA vs QAOA vs walksat.ipynb` | Historical; not used by efficient benchmark |
 
-**Upload to Claude (minimal):** this file + one reference JSON (`05-20_1337-efficient-scaling.json`) + latest PNG.  
-**Upload (full):** above + `train_lr_notebook_protocol.py` + notebook exported as `.py` or raw `.ipynb`.
 
 ---
 
@@ -227,7 +224,7 @@ def make_lr_angles(delta_gamma, delta_beta, depth, beta_schedule="decreasing",
 
 ```bash
 cd phasecraft
-python bm24_qaoa_sim.py --benchmark \
+python -m phasecraft.lib.sim.bm24_qaoa_sim --benchmark \
   --n-min 12 --n-max 20 --k 8 --r 176.54 \
   --algorithms lr_qaoa walksat walksatlm \
   --depth 5 --lr-dgamma ... --lr-dbeta ... \
@@ -238,7 +235,7 @@ python bm24_qaoa_sim.py --benchmark \
 **Single-depth training CLI (does NOT produce depth-sweep plot):**
 
 ```bash
-python train_lr_notebook_protocol.py --depth 5 --seed 27 \
+phasecraft-lr --depth 5 --seed 27 \
   --proxy-n-span 4 --proxy-size-per-n 50 --train-size 100
 ```
 
@@ -319,20 +316,8 @@ Angles per depth are **reusable** from JSON; re-benchmarking skips training but 
 ## 10. How to run (operator)
 
 ```bash
-cd /path/to/Quandela
 jupyter notebook phasecraft/experiments/lr_scaling/notebooks/LR_QAOA_benchmark.ipynb
 # Run All cells; outputs in phasecraft/bm24_runs/ (or phasecraft/results/bm24_runs/)
 ```
 
 Ensure `phasecraft` is importable (repo root or `phasecraft/` on `sys.path`).
-
----
-
-## 11. Related but out of scope
-
-- `Downloads/train_angles.py` — alternate trainer (full QAOA, different bounds/ensemble); **not** wired into efficient notebook.
-- Symmetry reduction / 8-SAT work elsewhere in monorepo — separate from this BM24 LR benchmark line.
-
----
-
-*End of handoff. Original source files unchanged by this document.*

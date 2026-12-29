@@ -2,7 +2,7 @@
 Bridge utilities to run symmetry-reduction Hessian analysis with Phasecraft formulas.
 
 This keeps the existing saddle/spectral machinery, but replaces b_s and c_alpha
-with the definitions used in `phasecraft/exact_ksat.py`.
+with the definitions used in `phasecraft/lib/ksat/exact_ksat.py`.
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ def phasecraft_b_s(betas: np.ndarray) -> np.ndarray:
 
 def _phasecraft_B(betas: np.ndarray, s: np.ndarray) -> np.ndarray:
     """
-    Local copy of Phasecraft B(betas, s) from `phasecraft/generalized_binomial_sum.py`.
+    Local copy of Phasecraft B(betas, s) from `phasecraft/lib/ksat/generalized_binomial_sum.py`.
     Kept here to avoid package-import issues in that module.
     """
     p = len(betas)

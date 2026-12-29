@@ -1,5 +1,5 @@
 # W-saddle workflow — from repo root:
-#   make -f phasecraft/Makefile.w_saddle help
+#   make -f phasecraft/experiments/w_saddle/Makefile.w_saddle help
 PYTHON ?= python3
 RUN := $(PYTHON) -m phasecraft.w_saddle
 RUNS := phasecraft/w_saddle/runs

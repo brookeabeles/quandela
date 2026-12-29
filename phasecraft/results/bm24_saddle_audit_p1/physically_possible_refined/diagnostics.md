@@ -1,8 +1,8 @@
-# Z Saddle / PL Diagnostic Handoff
+# Depth-one saddle and contour diagnostics
 
 Date: 2026-07-07
 
-This note summarizes the current state of the BM24 p=1 z-saddle crossover / Picard-Lefschetz diagnostic work. It is meant as a handoff for a new chat.
+This note summarizes the current state of the BM24 p=1 z-saddle crossover / Picard-Lefschetz diagnostic work.
 
 ## Main Conclusion
 
@@ -186,28 +186,3 @@ Safe wording:
 - “The finite random-start saddle search is not exhaustive.”
 - “The same competitor is used in both panels on all clean slices.”
 - “`D_n = 0` coincides with equal action here as an algebraic consequence of the observed ordering.”
-
-## Verification Already Run
-
-The following passed:
-
-```bash
-python -m py_compile \
-  experiments/bm24_saddle_audit_p1/physically_possible_refined_figures.py \
-  experiments/bm24_saddle_audit_p1/pl_homotopy_tracker.py \
-  experiments/bm24_saddle_audit_p1/continue_seed_branch_certified.py
-```
-
-## Git / Worktree Notes
-
-The worktree was already dirty before these edits. Do not blindly revert unrelated changes.
-
-Files touched by the z-saddle finalization include:
-
-- `experiments/bm24_saddle_audit_p1/physically_possible_refined_figures.py`
-- `experiments/bm24_saddle_audit_p1/pl_homotopy_tracker.py`
-- `experiments/bm24_saddle_audit_p1/continue_seed_branch_certified.py`
-- regenerated result files under `results/bm24_saddle_audit_p1/physically_possible_refined/`
-- regenerated PL cache/report files under `results/bm24_saddle_audit_p1/pl_homotopy_all_slices/`
-
-No files were intentionally deleted during this finalization.

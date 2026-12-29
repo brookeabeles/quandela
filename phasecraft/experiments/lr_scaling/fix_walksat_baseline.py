@@ -4,7 +4,6 @@ Recompute WalkSAT and WalkSATlm baselines in an existing scaling-tn14 checkpoint
 using the standard bm24_qaoa_sim implementations (classic break-count WalkSAT).
 
 Usage:
-    cd /Users/b/Quandela
     python3 phasecraft/experiments/lr_scaling/fix_walksat_baseline.py \
         phasecraft/results/bm24_runs/06-10/run1/scaling-tn14.json
 

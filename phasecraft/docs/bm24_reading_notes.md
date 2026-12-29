@@ -2,8 +2,7 @@
 
 Primary reference: <https://arxiv.org/abs/2208.06909>
 
-Local PDF copy noted by workspace context:
-`/Users/b/Downloads/PRXQuantum.5.030348 (1).pdf`
+[Reference material and code credits](../../docs/references/README.md)
 
 ## Local Naming
 
@@ -25,9 +24,7 @@ Local PDF copy noted by workspace context:
 | Saddle equations | Stationary equations for saddle analysis | `lib/ksat/variants/generalized_binomial_sum.PATCHED.py::generalized_binomial_sum_scaling_exponent_ksat`; `lib/saddles/krawczyk_p1_roots.py`; `experiments/w_saddle/core.py` | Distinguish z-coordinate and w-coordinate charts. |
 | Prefactor convention | Conv1 vs Conv2 offset | `bm24_prefactor_exponent_ksat`; `bm24_prefactor_exponent_ksat_all_subsets` | Important for matching `lambda_abs` to `Re Phi`. |
 
-## Thesis-Ready Definitions
-
-TODO: Convert each into polished thesis prose.
+## Interpreting results
 
 - **Finite-n evidence:** Direct evaluation or simulation at finite problem sizes.
 - **Saddle certification:** Krawczyk/interval evidence that a saddle root exists
@@ -36,9 +33,3 @@ TODO: Convert each into polished thesis prose.
   do not conflate with local certification.
 - **Competitor saddle:** A certified saddle discovered by search or continuation
   that may challenge the BM24 seed branch.
-
-## Reading Log
-
-| Date | Section | What changed in my understanding | Follow-up |
-|------|---------|-----------------------------------|-----------|
-| 2026-06-10 | Local code map | The repo has both a direct Prop. 4 / Eq. A10 p=1 implementation and a patched Convention-2 all-subsets implementation. | Confirm which one should be cited for each thesis figure. |

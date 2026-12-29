@@ -1,42 +1,36 @@
-# Phasecraft Research
+# Phasecraft experiments
 
-Research software for studying random k-SAT with the quantum approximate
-optimization algorithm (QAOA). Phasecraft revisits the analysis of Boulebnane
-and Montanaro (BM24) through finite-size simulation and certified saddle-point
-calculations. The scaling experiments use linear-ramp QAOA (LR-QAOA).
+[Repository overview](../README.md) · [Results](results/) · [Evidence and limitations](docs/thesis_claim_ledger.md)
 
-## Quick start
+This Python package contains the simulator, angle training code and saddle-point
+calculations used in the random k-SAT studies. The name follows the existing
+Python imports. See [source credits](../docs/references/README.md) for the
+Phasecraft Ltd. code used here.
 
-From this directory, use Python 3.10 or newer.
+## Run a study
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -e ".[dev]"
-python -m pytest
-```
+After [installation](../README.md#reproduce-the-figure), use the following
+commands from the repository root to inspect parameters and defaults.
 
-The installed commands provide entry points to the experiment pipelines.
+| Command | Purpose | Source and data |
+| --- | --- | --- |
+| `phasecraft-lr --help` | Inspect the historical linear-ramp training protocol | [Trainer](experiments/lr_scaling/train_lr_notebook_protocol.py) · [Benchmark runs](results/bm24_runs/) |
+| `phasecraft-z-saddle --help` | Compare finite-size exponents with saddle actions at depth one | [Audit](experiments/bm24_saddle_audit_p1/) · [Sweep index](results/bm24_saddle_audit_p1/RUN_INDEX.md) |
+| `phasecraft-w-saddle --help` | Find and track locally certified roots in a second coordinate system | [Workflow](experiments/w_saddle/) · [Saved runs](results/w_saddle_runs/) |
 
-```bash
-phasecraft-lr --help
-phasecraft-z-saddle --help
-phasecraft-w-saddle --help
-```
+For the fixed-size training protocol, start with the
+[benchmark notebook](experiments/lr_scaling/notebooks/LR_QAOA_benchmark.ipynb)
+and [fixed-size trainer](experiments/lr_scaling/train_lr_fixed_n.py).
+The [front-page example](../examples/scaling.py) reproduces the analysis
+directly from existing probabilities.
 
-## Explore the research
+## Read the implementation
 
-| Area | Start here |
-| --- | --- |
-| LR-QAOA training and scaling | [Experiment code](experiments/lr_scaling/) · [Benchmark notebook](experiments/lr_scaling/notebooks/LR_QAOA_benchmark.ipynb) |
-| Depth-one z-saddle audit | [Audit guide](experiments/bm24_saddle_audit_p1/README.md) · [Run index](results/bm24_saddle_audit_p1/RUN_INDEX.md) |
-| Saddle certification in (u, w) coordinates | [Workflow guide](experiments/w_saddle/README.md) |
-| Simulation and numerical methods | [Reusable library](lib/) |
-| Reading notes and thesis evidence | [BM24 reading notes](docs/bm24_reading_notes.md) · [Thesis claim ledger](docs/thesis_claim_ledger.md) |
+- [Simulator](lib/sim/bm24_qaoa_sim.py) generates instances, evolves the state and computes success probabilities.
+- [Saddle routines](lib/saddles/) and [certificate wording](lib/certificates/) separate numerical searches from local certification.
+- [Reading notes](docs/bm24_reading_notes.md) map paper equations to implementations and prefactor conventions.
+- [Open questions](docs/open_questions.md) describe which conclusions still need evidence.
 
-This is an active research workspace. The [results guide](results/README.md)
-indexes experiment outputs, and the [curation notes](docs/result_curation.md)
-explain how figures are selected as thesis evidence. Use the claim ledger to
-check which conclusions the results support.
-
-See [Contributing](CONTRIBUTING.md) for development and reproducibility guidance.
+The optional GPU environment is available with
+`python -m pip install "./phasecraft[gpu]"` from the repository root.
+The CUDA backend also requires CuPy. See the [GPU workflow](experiments/lr_scaling/gpu/) for hardware requirements.

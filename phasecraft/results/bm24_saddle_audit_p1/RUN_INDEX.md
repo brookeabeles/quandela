@@ -1,17 +1,24 @@
-# BM24 Saddle Audit Run Index
+# Depth-one saddle audit
 
-Result folders are named in readable UTC format:
+The [continuation code](../../experiments/bm24_saddle_audit_p1/continue_seed_branch_certified.py)
+follows the seed saddle as γ decreases. These are the two complete sweeps
+available in this checkout.
 
-- `run_MM-DD_HH-MM-SSZ`
-- Example: `run_05-27_13-13-28Z` means `May 27, 13:13:28 UTC`.
+| Sweep | Sampled γ range | Recorded local certifications | Data |
+| --- | --- | ---: | --- |
+| [Small angles](run_seed_branch_small_gamma/) | −0.001 to −0.75 | 76 of 76 | [CSV](run_seed_branch_small_gamma/seed_branch_continuation.csv) |
+| [Extended](run_seed_branch_g-2pi/) | −0.001 to −2π | 630 of 630 | [CSV](run_seed_branch_g-2pi/seed_branch_continuation.csv) |
 
-This is intentional and generated automatically by `run_audit()`.
+The flags apply at the sampled values. See the [interpretation](../../docs/thesis_claim_ledger.md)
+and [contour diagnostics](physically_possible_refined/diagnostics.md) for the
+limits of these checks. [Partial runs](_archive_partial/) contain incomplete outputs.
 
-## Latest Recommended Run
+## Historical run log
 
-- `run_05-27_14-18-48Z` (Conv2 primary baseline, anchor γ near optimum)
+The following identifiers document earlier experiments. The full timestamped
+directories are absent from this checkout. Use the linked sweeps above for inspection.
 
-## Small-γ certification sweep (lean outputs, no plots)
+### Small-γ certification sweep (lean outputs, no plots)
 
 - `run_05-27_15-06-27Z_g+0.001` — γ = +1e-3, `num_certified=3`
 - `run_05-27_15-06-33Z_g-0.001` — γ = -1e-3, `num_certified=1`
@@ -22,7 +29,7 @@ This is intentional and generated automatically by `run_audit()`.
 
 Each keeps: `summary.json`, `finite_n_exponents.json`, `saddle_table.json`, `object_comparison_table.json`.
 
-## Older full runs
+### Older full runs
 
 - `run_05-27_13-13-28Z`
   - Most complete and up-to-date output schema
@@ -35,7 +42,7 @@ Each keeps: `summary.json`, `finite_n_exponents.json`, `saddle_table.json`, `obj
     - `sanity_checks.json`
     - plots (`exponent_vs_saddles.png`, `gamma_stokes_scan.png`)
 
-## Relevant Past Runs
+### Relevant Past Runs
 
 - `run_05-27_11-10-19Z`
   - First run clearly showing BM24 iterate matching Conv1 finite-n exponent while not necessarily satisfying `G(z)=0`.
@@ -46,17 +53,3 @@ Each keeps: `summary.json`, `finite_n_exponents.json`, `saddle_table.json`, `obj
   - Uses a slightly different finite-n file naming style (`finite_n_exponents_conv1.json`, `finite_n_exponents_conv2.json`).
 
   - (Archived as partial) `run_05-27_13-12-29Z` contains only sanity preflight output.
-
-## Incomplete / Partial Artifacts (Archived)
-
-Partial/aborted runs are moved to:
-
-- `results/_archive_partial/`
-
-Currently archived examples include:
-
-- `run_05-27_11-01-13Z` (empty aborted run)
-- `run_05-27_10-59-13Z`, `run_05-27_10-59-28Z` (early partial bring-up)
-- `run_05-27_13-12-29Z` (sanity-only preflight)
-
-For analysis/reporting, prefer the latest recommended run above.
