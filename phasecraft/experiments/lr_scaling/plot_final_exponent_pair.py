@@ -22,7 +22,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-_OUT_DIR = _PHASECRAFT / "THESIS-FINAL GRAPHS"
+_OUT_DIR = _PHASECRAFT / "THESIS-FINAL-GRAPHS"
 _ANALYSIS_DIR = _PHASECRAFT / "results/bm24_runs/analysis/final_exponent_pair"
 _RAW_JSON = (
     _PHASECRAFT

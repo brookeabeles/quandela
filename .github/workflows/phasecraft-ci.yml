@@ -2,13 +2,8 @@ name: Phasecraft CI
 
 on:
   push:
-    paths:
-      - 'phasecraft/**'
-      - '.github/workflows/phasecraft-ci.yml'
+    branches: [main]
   pull_request:
-    paths:
-      - 'phasecraft/**'
-      - '.github/workflows/phasecraft-ci.yml'
 
 permissions:
   contents: read
@@ -16,9 +11,6 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: phasecraft
     strategy:
       fail-fast: false
       matrix:
@@ -32,7 +24,7 @@ jobs:
           cache: pip
           cache-dependency-path: phasecraft/pyproject.toml
       - name: Install Phasecraft
-        run: python -m pip install ".[dev]"
+        run: python -m pip install "./phasecraft[dev]"
       - name: Smoke-test installed commands
         working-directory: ${{ runner.temp }}
         run: |
@@ -41,5 +33,7 @@ jobs:
           phasecraft-w-saddle --help
       - name: Run tests
         run: python -m pytest
+      - name: Reproduce the README figure
+        run: python -m examples.scaling --plot "${{ runner.temp }}/scaling.png"
       - name: Compile Python sources
-        run: python -m compileall -q lib experiments tests
+        run: python -m compileall -q phasecraft/lib phasecraft/experiments tests examples studies
