@@ -6,7 +6,7 @@ corrected saddle map (**k = 2^q**, not 2q) via `symmetry_reduction/newton_saddle
 ## Run
 
 ```bash
-cd /path/to/Quandela
+cd studies
 python3.12 symmetry_reduction/fixed/regenerate_p1_q3.py          # p=1 (default)
 python3.12 symmetry_reduction/fixed/regenerate_p1_q3.py --p 3   # p>1 (slower homotopy)
 ```

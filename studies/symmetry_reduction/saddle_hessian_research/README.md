@@ -22,7 +22,7 @@ Findings and figures live in `figures/`. Scripts import from the parent `symmetr
 
 ## Running
 
-From **repo root** (e.g. `Quandela/`):
+Run from the `studies/` directory.
 
 ```bash
 python -m symmetry_reduction.saddle_hessian_research.direction1_spectral_tail   # Direction 1

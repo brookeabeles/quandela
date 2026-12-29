@@ -8,7 +8,7 @@ with the definitions used in `phasecraft/exact_ksat.py`.
 from __future__ import annotations
 
 import numpy as np
-from phasecraft.optimal_angles import optimal_angles, optimal_angles_biased
+from phasecraft.lib.angles.optimal_angles import optimal_angles, optimal_angles_biased
 
 
 def phasecraft_b_s(betas: np.ndarray) -> np.ndarray:

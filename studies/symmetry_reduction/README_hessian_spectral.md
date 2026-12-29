@@ -19,7 +19,7 @@ This folder implements the numerical probe of the QAOA Hessian perturbation \(H_
 
 ## Usage
 
-From repo root:
+Run from the `studies/` directory.
 
 ```bash
 # Run sweep for p=1..5 (discrete γ), save to symmetry_reduction/data/

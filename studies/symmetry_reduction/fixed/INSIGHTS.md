@@ -14,7 +14,7 @@
 | **2** | **\(k_{99}\) vs \(p\) scaling at \(y=0\)** | Power law \(k_{99}\sim C p^\alpha\) with \(\alpha\approx 2\)–4 sets BM24 / block-decay exponents; cheap without saddle. |
 | **3** | **Audit: \(k=2^q\) vs \(k=2q\)** | Wrong map is a *different* fixed point — saddles and all Hessian plots from pre-fix code need re-run. |
 | **4** | **Integral error: \(k_{99}\) vs stable rank** | At large p, stable rank \(\ll k_{99}\); probe1 asks which controls Gaussian truncation error. |
-| **5** | **Link to z-Krawczyk / PL** | Old pipeline in `phasecraft/og_krawczyk_data` certifies roots in **z**; u/y 8-SAT saddle is a different chart — compare only after explicit change of variables. |
+| **5** | **Link to z-Krawczyk / PL** | Old pipeline in `phasecraft/results/archive/og_krawczyk_data` certifies roots in **z**; u/y 8-SAT saddle is a different chart — compare only after explicit change of variables. |
 | **6** | **γ-homotopy engineering** | Cold starts from \(\gamma\sim 10^{-12}\) need \(\mathcal{O}(10^2)\) steps to reach \(\gamma\sim 0.14\); warmstart along γ sweeps is mandatory for \(p\ge 2\). |
 
 ## New figures (`explore_directions.py`)

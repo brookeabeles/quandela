@@ -15,7 +15,7 @@ This folder implements the numerical and analytic work toward proving **exponent
 
 ## Quick run
 
-From the **repository root** (Quandela):
+Run from the `studies/` directory.
 
 ```bash
 python -m symmetry_reduction.eigenvalue_decay.run_eigenvalue_decay

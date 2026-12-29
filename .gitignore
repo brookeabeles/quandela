@@ -1,9 +1,27 @@
-__pycache__/
-*.pyc
+# Local tools and environments
+.DS_Store
+.vscode/
+.cursor/
+.claude/
+.idea/
+.env
+.env.*
+!.env.example
 .venv/
 venv/
-.env
-.DS_Store
+__pycache__/
+*.py[cod]
 .ipynb_checkpoints/
-.cursor/
-argument-principle-viz/node_modules/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Generated output
+node_modules/
+dist/
+build/
+*.log
+/tmp/
+/phasecraft/tmp/
+/scaling.png
+/studies/**/figures/

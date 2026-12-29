@@ -15,10 +15,10 @@ This folder now contains a staged implementation aligned to the instructions in
 ## Quick commands
 
 ```bash
-python3 "optimal angles/run_qaoa_angles.py" --mode toy-opt --out "optimal angles/toy_opt.json"
-python3 "optimal angles/run_qaoa_angles.py" --mode toy-validate --beta -1.57079632679 --gamma 3.14159265359 --out "optimal angles/toy_val.json"
-python3 "optimal angles/run_qaoa_angles.py" --mode p1-opt --k 8 --r 176.54 --n-eval 30 --out "optimal angles/p1_opt_k8.json"
-python3 "optimal angles/run_qaoa_angles.py" --mode general-opt --k 8 --p 2 --r 176.54 --out "optimal angles/general_opt_k8_p2.json"
+python3 "optimal_angles/run_qaoa_angles.py" --mode toy-opt --out "optimal_angles/toy_opt.json"
+python3 "optimal_angles/run_qaoa_angles.py" --mode toy-validate --beta -1.57079632679 --gamma 3.14159265359 --out "optimal_angles/toy_val.json"
+python3 "optimal_angles/run_qaoa_angles.py" --mode p1-opt --k 8 --r 176.54 --n-eval 30 --out "optimal_angles/p1_opt_k8.json"
+python3 "optimal_angles/run_qaoa_angles.py" --mode general-opt --k 8 --p 2 --r 176.54 --out "optimal_angles/general_opt_k8_p2.json"
 ```
 
 ## Notes

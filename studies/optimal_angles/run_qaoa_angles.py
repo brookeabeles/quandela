@@ -39,7 +39,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument(
         "--history",
         type=Path,
-        default=Path("optimal angles/qaoa_angle_optimization_history.jsonl"),
+        default=Path("optimal_angles/qaoa_angle_optimization_history.jsonl"),
         help="Append-only JSONL history file; one line per run.",
     )
     return p.parse_args()
