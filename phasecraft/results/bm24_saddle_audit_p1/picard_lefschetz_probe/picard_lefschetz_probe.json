@@ -1079,6 +1079,6 @@
       ]
     }
   ],
-  "figure": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/picard_lefschetz_probe/pl_upward_flow_sanity.png",
-  "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/picard_lefschetz_probe/picard_lefschetz_probe_report.md"
+  "figure": "phasecraft/experiments/bm24_saddle_audit_p1/results/picard_lefschetz_probe/pl_upward_flow_sanity.png",
+  "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/picard_lefschetz_probe/picard_lefschetz_probe_report.md"
 }

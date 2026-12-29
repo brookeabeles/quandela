@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "bm24_gap_seed_audit",
-  "angles": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/angles_train12_mean_p_p2-5-8-10-15-20-30-40-50_from_run1.json",
+  "angles": "phasecraft/results/bm24_runs/bm24_gap_audit/angles_train12_mean_p_p2-5-8-10-15-20-30-40-50_from_run1.json",
   "eval_seed": 100027,
   "train_seed": 27,
   "train_size": 100,

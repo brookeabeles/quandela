@@ -287,7 +287,7 @@
     }
   },
   "run_meta": {
-    "shell_command": "/Users/b/miniforge3/bin/python bm24_qaoa_sim.py --benchmark --n-min 12 --n-max 20 --k 8 --r 176.54 --test-size 200 --seed 27 --algorithms lr_qaoa walksat walksatlm --depth 15 --lr-dgamma -1.4657701854 --lr-dbeta 0.8130636717 --lr-angle-convention bm24 --lr-beta-schedule decreasing --plot-benchmark",
+    "shell_command": "python bm24_qaoa_sim.py --benchmark --n-min 12 --n-max 20 --k 8 --r 176.54 --test-size 200 --seed 27 --algorithms lr_qaoa walksat walksatlm --depth 15 --lr-dgamma -1.4657701854 --lr-dbeta 0.8130636717 --lr-angle-convention bm24 --lr-beta-schedule decreasing --plot-benchmark",
     "argv": [
       "bm24_qaoa_sim.py",
       "--benchmark",
@@ -319,8 +319,8 @@
       "decreasing",
       "--plot-benchmark"
     ],
-    "cwd": "/Users/b/Quandela/phasecraft",
-    "python": "/Users/b/miniforge3/bin/python",
+    "cwd": "phasecraft",
+    "python": "python",
     "mode": "benchmark",
     "algorithms": [
       "lr_qaoa",
@@ -368,7 +368,7 @@
     ]
   },
   "plot_summary": {
-    "plot_path": "/Users/b/Quandela/phasecraft/bm24_runs/05-29_1630-bench.png",
+    "plot_path": "phasecraft/bm24_runs/05-29_1630-bench.png",
     "equiv_flips_per_shot": 1.0,
     "n_values": [
       12,

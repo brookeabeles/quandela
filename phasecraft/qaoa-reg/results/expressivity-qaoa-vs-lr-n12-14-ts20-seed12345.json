@@ -53,7 +53,7 @@
     "force_cpu": true,
     "batch_on_cpu": false,
     "require_gpu": false,
-    "output_dir": "/Users/b/Quandela/phasecraft/qaoa-reg/results",
+    "output_dir": "phasecraft/qaoa-reg/results",
     "run_stem": "expressivity-qaoa-vs-lr-n12-14-ts20-seed12345"
   },
   "trace": [

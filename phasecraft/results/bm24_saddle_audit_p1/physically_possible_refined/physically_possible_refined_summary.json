@@ -53,7 +53,7 @@
     ],
     "starts": 200,
     "possible_exponent_tol": 0.0,
-    "source_refined_scan": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/refined_transition_scan/refined_transition_scan.json",
+    "source_refined_scan": "phasecraft/results/bm24_saddle_audit_p1/refined_transition_scan/refined_transition_scan.json",
     "timestamp": "2026-07-07T13:20:03Z"
   },
   "counts": {
@@ -256,7 +256,7 @@
     }
   ],
   "finite_n_stability": {
-    "json": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/finite_n_crossover_stability.json",
+    "json": "phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/finite_n_crossover_stability.json",
     "nonmonotone_betas": [
       0.6
     ],
@@ -721,7 +721,7 @@
     ]
   },
   "finite_n_mechanism_audit": {
-    "json": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/finite_n_mechanism_audit.json",
+    "json": "phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/finite_n_mechanism_audit.json",
     "rows": [
       {
         "beta": 0.4,
@@ -1363,7 +1363,7 @@
     ]
   },
   "equal_real_action_refined_brackets": {
-    "json": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/equal_real_action_refined_brackets.json",
+    "json": "phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/equal_real_action_refined_brackets.json",
     "rows": [
       {
         "beta": 0.4,
@@ -1634,7 +1634,7 @@
     ]
   },
   "interval_comparisons": {
-    "json": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/interval_comparisons.json",
+    "json": "phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/interval_comparisons.json",
     "rate_vs_anti_stokes": [
       {
         "beta": 0.4,
@@ -1905,13 +1905,13 @@
     ]
   },
   "figures": [
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/separated_crossover_and_pl_conditions.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/separated_crossover_and_pl_conditions.pdf",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/possible_exponent_transition_map_with_pl.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/possible_exponent_boundary_curve_with_pl.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/possible_vs_impossible_competitor_counts.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/possible_filter_removed_rate_and_exact_gap.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/finite_n_crossover_stability.png"
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/separated_crossover_and_pl_conditions.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/separated_crossover_and_pl_conditions.pdf",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/possible_exponent_transition_map_with_pl.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/possible_exponent_boundary_curve_with_pl.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/possible_vs_impossible_competitor_counts.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/possible_filter_removed_rate_and_exact_gap.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/finite_n_crossover_stability.png"
   ],
-  "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/physically_possible_refined_report.md"
+  "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/physically_possible_refined/physically_possible_refined_report.md"
 }

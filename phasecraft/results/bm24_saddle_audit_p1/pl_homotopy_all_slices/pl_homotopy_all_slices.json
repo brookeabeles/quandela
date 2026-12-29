@@ -1101,11 +1101,11 @@
         }
       ],
       "figures": [
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p350000/pl_homotopy_stokes_anti_stokes.png",
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p350000/pl_homotopy_exact_gap_switch.png"
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p350000/pl_homotopy_stokes_anti_stokes.png",
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p350000/pl_homotopy_exact_gap_switch.png"
       ],
-      "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p350000/pl_homotopy_tracker_report.md",
-      "json": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p350000/pl_homotopy_tracker.json",
+      "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p350000/pl_homotopy_tracker_report.md",
+      "json": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p350000/pl_homotopy_tracker.json",
       "status": "ok"
     },
     {
@@ -2077,11 +2077,11 @@
         }
       ],
       "figures": [
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p400000/pl_homotopy_stokes_anti_stokes.png",
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p400000/pl_homotopy_exact_gap_switch.png"
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p400000/pl_homotopy_stokes_anti_stokes.png",
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p400000/pl_homotopy_exact_gap_switch.png"
       ],
-      "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p400000/pl_homotopy_tracker_report.md",
-      "json": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p400000/pl_homotopy_tracker.json",
+      "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p400000/pl_homotopy_tracker_report.md",
+      "json": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p400000/pl_homotopy_tracker.json",
       "status": "ok"
     },
     {
@@ -3054,11 +3054,11 @@
         }
       ],
       "figures": [
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p450000/pl_homotopy_stokes_anti_stokes.png",
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p450000/pl_homotopy_exact_gap_switch.png"
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p450000/pl_homotopy_stokes_anti_stokes.png",
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p450000/pl_homotopy_exact_gap_switch.png"
       ],
-      "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p450000/pl_homotopy_tracker_report.md",
-      "json": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p450000/pl_homotopy_tracker.json",
+      "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p450000/pl_homotopy_tracker_report.md",
+      "json": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p450000/pl_homotopy_tracker.json",
       "status": "ok"
     },
     {
@@ -4032,11 +4032,11 @@
         }
       ],
       "figures": [
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p500000/pl_homotopy_stokes_anti_stokes.png",
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p500000/pl_homotopy_exact_gap_switch.png"
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p500000/pl_homotopy_stokes_anti_stokes.png",
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p500000/pl_homotopy_exact_gap_switch.png"
       ],
-      "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p500000/pl_homotopy_tracker_report.md",
-      "json": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p500000/pl_homotopy_tracker.json",
+      "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p500000/pl_homotopy_tracker_report.md",
+      "json": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p500000/pl_homotopy_tracker.json",
       "status": "ok"
     },
     {
@@ -5010,11 +5010,11 @@
         }
       ],
       "figures": [
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p543400/pl_homotopy_stokes_anti_stokes.png",
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p543400/pl_homotopy_exact_gap_switch.png"
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p543400/pl_homotopy_stokes_anti_stokes.png",
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p543400/pl_homotopy_exact_gap_switch.png"
       ],
-      "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p543400/pl_homotopy_tracker_report.md",
-      "json": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p543400/pl_homotopy_tracker.json",
+      "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p543400/pl_homotopy_tracker_report.md",
+      "json": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p543400/pl_homotopy_tracker.json",
       "status": "ok"
     },
     {
@@ -5988,11 +5988,11 @@
         }
       ],
       "figures": [
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p575000/pl_homotopy_stokes_anti_stokes.png",
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p575000/pl_homotopy_exact_gap_switch.png"
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p575000/pl_homotopy_stokes_anti_stokes.png",
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p575000/pl_homotopy_exact_gap_switch.png"
       ],
-      "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p575000/pl_homotopy_tracker_report.md",
-      "json": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p575000/pl_homotopy_tracker.json",
+      "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p575000/pl_homotopy_tracker_report.md",
+      "json": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p575000/pl_homotopy_tracker.json",
       "status": "ok"
     },
     {
@@ -6974,11 +6974,11 @@
         }
       ],
       "figures": [
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p625000/pl_homotopy_stokes_anti_stokes.png",
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p625000/pl_homotopy_exact_gap_switch.png"
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p625000/pl_homotopy_stokes_anti_stokes.png",
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p625000/pl_homotopy_exact_gap_switch.png"
       ],
-      "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p625000/pl_homotopy_tracker_report.md",
-      "json": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p625000/pl_homotopy_tracker.json",
+      "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p625000/pl_homotopy_tracker_report.md",
+      "json": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p625000/pl_homotopy_tracker.json",
       "status": "ok"
     },
     {
@@ -7956,17 +7956,17 @@
         }
       ],
       "figures": [
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p650000/pl_homotopy_stokes_anti_stokes.png",
-        "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p650000/pl_homotopy_exact_gap_switch.png"
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p650000/pl_homotopy_stokes_anti_stokes.png",
+        "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p650000/pl_homotopy_exact_gap_switch.png"
       ],
-      "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p650000/pl_homotopy_tracker_report.md",
-      "json": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p650000/pl_homotopy_tracker.json",
+      "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p650000/pl_homotopy_tracker_report.md",
+      "json": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/beta_0p650000/pl_homotopy_tracker.json",
       "status": "ok"
     }
   ],
   "figures": [
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/pl_homotopy_all_slices_summary.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/pl_homotopy_all_slices_summary.pdf"
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/pl_homotopy_all_slices_summary.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/pl_homotopy_all_slices_summary.pdf"
   ],
-  "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/pl_homotopy_all_slices_report.md"
+  "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_all_slices/pl_homotopy_all_slices_report.md"
 }

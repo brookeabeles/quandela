@@ -1,6 +1,6 @@
 {
-  "run1": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
-  "run4": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+  "run1": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+  "run4": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
   "fair_window": "n=14\u201318",
   "rows": [
     {

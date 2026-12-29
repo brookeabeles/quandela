@@ -671,9 +671,9 @@
     "continuation_nmin18_c0_zero_compatible": false
   },
   "outputs": {
-    "png": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/prefactor_fig1_gap_vs_n.png",
-    "pdf": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/prefactor_fig1_gap_vs_n.pdf",
-    "csv": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/prefactor_fig1_gap_vs_n_data.csv",
-    "caption": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/prefactor_fig1_gap_vs_n_caption.txt"
+    "png": "phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/prefactor_fig1_gap_vs_n.png",
+    "pdf": "phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/prefactor_fig1_gap_vs_n.pdf",
+    "csv": "phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/prefactor_fig1_gap_vs_n_data.csv",
+    "caption": "phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/prefactor_fig1_gap_vs_n_caption.txt"
   }
 }

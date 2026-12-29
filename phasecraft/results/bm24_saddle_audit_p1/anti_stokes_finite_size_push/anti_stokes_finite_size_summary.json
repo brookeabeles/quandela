@@ -238,18 +238,18 @@
     }
   ],
   "figures": [
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/anti_stokes_dense_window.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/finite_size_drift_to_anti_stokes.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/gamma_cross_vs_inverse_n_misidentification.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/rate_overlay_seed_pair_exact_n.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/rate_overlay_seed_pair_exact_n.pdf",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/rate_overlay_seed_pair_exact_n_full_gamma.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/rate_overlay_seed_pair_exact_n_full_gamma.pdf",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/rate_overlay_seed_pair_exact_n.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/rate_overlay_seed_pair_exact_n.pdf",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/rate_overlay_seed_pair_exact_n_full_gamma.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/rate_overlay_seed_pair_exact_n_full_gamma.pdf",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/finite_size_residual_convergence.png"
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/anti_stokes_dense_window.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/finite_size_drift_to_anti_stokes.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/gamma_cross_vs_inverse_n_misidentification.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/rate_overlay_seed_pair_exact_n.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/rate_overlay_seed_pair_exact_n.pdf",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/rate_overlay_seed_pair_exact_n_full_gamma.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/rate_overlay_seed_pair_exact_n_full_gamma.pdf",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/rate_overlay_seed_pair_exact_n.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/rate_overlay_seed_pair_exact_n.pdf",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/rate_overlay_seed_pair_exact_n_full_gamma.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/PAPER-RESULTS/rate_overlay_seed_pair_exact_n_full_gamma.pdf",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/finite_size_residual_convergence.png"
   ],
-  "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/anti_stokes_finite_size_report.md"
+  "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/anti_stokes_finite_size_report.md"
 }

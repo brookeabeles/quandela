@@ -22,9 +22,9 @@ The dominance is not challenged by two unrelated saddles. Branches 43 and 46 are
 
 ## Generated figures
 
-- `physical_phase_diagram`: `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/physical_dominance_phase_diagram_beta_gamma.png`
-- `anti_stokes`: `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/anti_stokes_crossing_gamma.png`
-- `finite_n_drift`: `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/finite_n_crossing_drift.png`
-- `algebraic_vs_physical`: `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/algebraic_vs_physical_saddles_scatter.png`
-- `large_gamma_plateau`: `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/large_gamma_plateau.png`
-- `branch_43_46_pair`: `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/branch_43_46_pair_diagnostic.png`
+- `physical_phase_diagram`: `phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/physical_dominance_phase_diagram_beta_gamma.png`
+- `anti_stokes`: `phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/anti_stokes_crossing_gamma.png`
+- `finite_n_drift`: `phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/finite_n_crossing_drift.png`
+- `algebraic_vs_physical`: `phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/algebraic_vs_physical_saddles_scatter.png`
+- `large_gamma_plateau`: `phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/large_gamma_plateau.png`
+- `branch_43_46_pair`: `phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/branch_43_46_pair_diagnostic.png`

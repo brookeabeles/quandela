@@ -32,7 +32,7 @@ Best result files:
 
 Directory:
 
-`/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/sweep_beta_gamma_full/`
+`phasecraft/results/bm24_saddle_audit_p1/sweep_beta_gamma_full/`
 
 ## What "Seed Failure" Means
 

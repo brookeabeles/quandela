@@ -1,6 +1,6 @@
 {
   "source_run": "06-09_1912-train16-tr100-te200-n14-18",
-  "source_path": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/06-09_1912-train16-tr100-te200-n14-18.json",
+  "source_path": "phasecraft/results/bm24_runs/06-09/run4/06-09_1912-train16-tr100-te200-n14-18.json",
   "test_size_used": 15,
   "config": {
     "k": 8,

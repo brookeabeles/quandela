@@ -16,28 +16,28 @@ The strongest current result is:
 
 Primary report:
 
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/physically_possible_refined_report.md`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/physically_possible_refined_report.md`
 
 Primary figure:
 
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/separated_crossover_and_pl_conditions.png`
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/separated_crossover_and_pl_conditions.pdf`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/separated_crossover_and_pl_conditions.png`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/separated_crossover_and_pl_conditions.pdf`
 
 Key JSON outputs:
 
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/physically_possible_refined.json`
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/physically_possible_refined_summary.json`
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/finite_n_crossover_stability.json`
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/finite_n_mechanism_audit.json`
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/equal_real_action_refined_brackets.json`
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/interval_comparisons.json`
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/beta035_left_censor_resolution.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/physically_possible_refined.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/physically_possible_refined_summary.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/finite_n_crossover_stability.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/finite_n_mechanism_audit.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/equal_real_action_refined_brackets.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/interval_comparisons.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/beta035_left_censor_resolution.json`
 
 Key scripts:
 
-- `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/physically_possible_refined_figures.py`
-- `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/pl_homotopy_tracker.py`
-- `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/continue_seed_branch_certified.py`
+- `phasecraft/experiments/bm24_saddle_audit_p1/physically_possible_refined_figures.py`
+- `phasecraft/experiments/bm24_saddle_audit_p1/pl_homotopy_tracker.py`
+- `phasecraft/experiments/bm24_saddle_audit_p1/continue_seed_branch_certified.py`
 
 ## Current Figure Meaning
 
@@ -101,7 +101,7 @@ Current refined widths are about `7.81e-04`, satisfying the requested `<= 1e-3`.
 
 See:
 
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/equal_real_action_refined_brackets.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/equal_real_action_refined_brackets.json`
 
 ## Interval Comparisons
 
@@ -151,7 +151,7 @@ So `beta=0.35` remains left-censored rather than resolved.
 
 See:
 
-- `/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/beta035_left_censor_resolution.json`
+- `phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/beta035_left_censor_resolution.json`
 
 ### beta = 0.60
 

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "kind": "bm24_gap_eval_rows",
-  "angles": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/angles_grid_existing.json",
-  "output": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/probe_n12-16_N10.csv",
+  "angles": "phasecraft/results/bm24_runs/bm24_gap_audit/angles_grid_existing.json",
+  "output": "phasecraft/results/bm24_runs/bm24_gap_audit/probe_n12-16_N10.csv",
   "k": 8,
   "r": 176.54,
   "n_values": [

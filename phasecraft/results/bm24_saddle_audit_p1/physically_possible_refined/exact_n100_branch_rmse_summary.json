@@ -6,8 +6,8 @@
     "K_clause": 8,
     "r": 176.54,
     "lambda_source": "finite_n_exponent_grid(..., [100])",
-    "branch_source": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/pl_homotopy_all_slices/pl_homotopy_all_slices.json",
-    "gamma_as_source": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/equal_real_action_refined_brackets.json",
+    "branch_source": "phasecraft/results/bm24_saddle_audit_p1/pl_homotopy_all_slices/pl_homotopy_all_slices.json",
+    "gamma_as_source": "phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/equal_real_action_refined_brackets.json",
     "rmse_primary_convention": "full_exponent = Re Phi + conv2_pref compared to lambda_abs(100)"
   },
   "summary_rows": [

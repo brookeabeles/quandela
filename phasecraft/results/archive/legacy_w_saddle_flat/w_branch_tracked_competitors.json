@@ -3547,7 +3547,7 @@
       "proof_note": "Competitor w is warm-started along one sheet from anchor; Re(Phi) gap is vs certified/interpolated seed at each gamma.",
       "sweep_source": {
         "timestamp": "2026-05-18T13:50:44.429890+00:00",
-        "command": "/Users/b/Quandela/phasecraft/continue_w_saddle_branch.py --competitor-sweep-only --in phasecraft/w_branch_r1_neg_gamma.json --competitor-starts 800 --cluster-tol 1e-4 --dps 60 --refine-gamma-lo -0.98 --refine-gamma-hi -0.82 --refine-num-points 35 --out phasecraft/w_branch_competitors_robust.json --plot-analysis phasecraft/w_branch_competitors_robust_analysis.png",
+        "command": "phasecraft/continue_w_saddle_branch.py --competitor-sweep-only --in phasecraft/w_branch_r1_neg_gamma.json --competitor-starts 800 --cluster-tol 1e-4 --dps 60 --refine-gamma-lo -0.98 --refine-gamma-hi -0.82 --refine-num-points 35 --out phasecraft/w_branch_competitors_robust.json --plot-analysis phasecraft/w_branch_competitors_robust_analysis.png",
         "gamma_start": -0.01,
         "gamma_stop": -1.0,
         "num_points": 118,
@@ -7033,7 +7033,7 @@
       "proof_note": "Competitor w is warm-started along one sheet from anchor; Re(Phi) gap is vs certified/interpolated seed at each gamma.",
       "sweep_source": {
         "timestamp": "2026-05-18T13:50:44.429890+00:00",
-        "command": "/Users/b/Quandela/phasecraft/continue_w_saddle_branch.py --competitor-sweep-only --in phasecraft/w_branch_r1_neg_gamma.json --competitor-starts 800 --cluster-tol 1e-4 --dps 60 --refine-gamma-lo -0.98 --refine-gamma-hi -0.82 --refine-num-points 35 --out phasecraft/w_branch_competitors_robust.json --plot-analysis phasecraft/w_branch_competitors_robust_analysis.png",
+        "command": "phasecraft/continue_w_saddle_branch.py --competitor-sweep-only --in phasecraft/w_branch_r1_neg_gamma.json --competitor-starts 800 --cluster-tol 1e-4 --dps 60 --refine-gamma-lo -0.98 --refine-gamma-hi -0.82 --refine-num-points 35 --out phasecraft/w_branch_competitors_robust.json --plot-analysis phasecraft/w_branch_competitors_robust_analysis.png",
         "gamma_start": -0.01,
         "gamma_stop": -1.0,
         "num_points": 118,
@@ -7046,7 +7046,7 @@
   ],
   "metadata": {
     "timestamp": "2026-05-18T17:20:40.052663+00:00",
-    "command": "/Users/b/Quandela/phasecraft/continue_w_saddle_branch.py --track-competitor-branches --in phasecraft/w_branch_competitors_robust.json --seed-branch-in phasecraft/w_branch_r1_neg_gamma.json --track-anchors=-0.62,-0.91 --track-gamma-step 0.01 --track-gamma-hi -0.50 --track-gamma-lo -0.98 --dps 60 --max-inflate-iters 6 --out phasecraft/w_branch_tracked_competitors.json --track-plot phasecraft/w_branch_tracked_competitors.png",
+    "command": "phasecraft/continue_w_saddle_branch.py --track-competitor-branches --in phasecraft/w_branch_competitors_robust.json --seed-branch-in phasecraft/w_branch_r1_neg_gamma.json --track-anchors=-0.62,-0.91 --track-gamma-step 0.01 --track-gamma-hi -0.50 --track-gamma-lo -0.98 --dps 60 --max-inflate-iters 6 --out phasecraft/w_branch_tracked_competitors.json --track-plot phasecraft/w_branch_tracked_competitors.png",
     "sweep_in": "phasecraft/w_branch_competitors_robust.json",
     "seed_branch_in": "phasecraft/w_branch_r1_neg_gamma.json",
     "anchors": [

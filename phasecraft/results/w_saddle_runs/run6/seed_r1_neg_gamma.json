@@ -10614,7 +10614,7 @@
   ],
   "metadata": {
     "timestamp": "2026-05-26T20:20:57.062119+00:00",
-    "command": "/Users/b/Quandela/phasecraft/w_saddle/__main__.py pipeline --preset r1-neg-gamma --robust-sweep --r 1.0 --dps 80 --competitor-starts 500 --seed 0 --gamma-start -0.01 --gamma-stop -1.0 --num-points 100 --plots --enclose-action --proof-metadata",
+    "command": "phasecraft/w_saddle/__main__.py pipeline --preset r1-neg-gamma --robust-sweep --r 1.0 --dps 80 --competitor-starts 500 --seed 0 --gamma-start -0.01 --gamma-stop -1.0 --num-points 100 --plots --enclose-action --proof-metadata",
     "subcommand": "continue",
     "dps": 80,
     "escalate": true,

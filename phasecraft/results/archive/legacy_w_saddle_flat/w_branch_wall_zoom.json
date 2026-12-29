@@ -49573,7 +49573,7 @@
   ],
   "metadata": {
     "timestamp": "2026-05-18T14:04:00.959739+00:00",
-    "command": "/Users/b/Quandela/phasecraft/continue_w_saddle_branch.py --competitor-sweep-only --in phasecraft/w_branch_r1_neg_gamma.json --competitor-starts 1200 --refine-gamma-lo -0.97 --refine-gamma-hi -0.88 --refine-num-points 50 --out phasecraft/w_branch_wall_zoom.json --plot-analysis phasecraft/w_branch_wall_zoom.png",
+    "command": "phasecraft/continue_w_saddle_branch.py --competitor-sweep-only --in phasecraft/w_branch_r1_neg_gamma.json --competitor-starts 1200 --refine-gamma-lo -0.97 --refine-gamma-hi -0.88 --refine-num-points 50 --out phasecraft/w_branch_wall_zoom.json --plot-analysis phasecraft/w_branch_wall_zoom.png",
     "gamma_start": -0.01,
     "gamma_stop": -1.0,
     "num_points": 140,

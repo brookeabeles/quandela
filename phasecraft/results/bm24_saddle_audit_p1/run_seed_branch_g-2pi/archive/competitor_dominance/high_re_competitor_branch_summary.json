@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "source_summary": "/Users/b/Quandela/phasecraft/bm24_saddle_audit_p1/results/run_seed_branch_g-2pi/competitor_dominance/competitor_dominance_summary.json",
-    "continuation_json": "/Users/b/Quandela/phasecraft/bm24_saddle_audit_p1/results/run_seed_branch_g-2pi/seed_branch_continuation.json",
+    "source_summary": "phasecraft/bm24_saddle_audit_p1/results/run_seed_branch_g-2pi/competitor_dominance/competitor_dominance_summary.json",
+    "continuation_json": "phasecraft/bm24_saddle_audit_p1/results/run_seed_branch_g-2pi/seed_branch_continuation.json",
     "gammas": [
       -0.3,
       -0.6,

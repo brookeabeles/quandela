@@ -1,7 +1,7 @@
 {
   "configs": [
     {
-      "path": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "path": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "seed": 27,
       "train_n": 12,
       "train_size": 100,
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "path": "/Users/b/Quandela/phasecraft/results/bm24_runs/multi_seed_ctyp_cann/06-24/run1/train12-tr100-te200-n12-18-seed0.json",
+      "path": "phasecraft/results/bm24_runs/multi_seed_ctyp_cann/06-24/run1/train12-tr100-te200-n12-18-seed0.json",
       "seed": 0,
       "train_n": 12,
       "train_size": 100,
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "path": "/Users/b/Quandela/phasecraft/results/bm24_runs/multi_seed_ctyp_cann/06-24/run2/train12-tr100-te200-n12-18-seed42.json",
+      "path": "phasecraft/results/bm24_runs/multi_seed_ctyp_cann/06-24/run2/train12-tr100-te200-n12-18-seed42.json",
       "seed": 42,
       "train_n": 12,
       "train_size": 100,

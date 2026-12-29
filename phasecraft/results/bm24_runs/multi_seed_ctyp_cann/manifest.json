@@ -26,7 +26,7 @@
       "status": "ok",
       "returncode": 0,
       "elapsed_s": 9115.43743109703,
-      "json": "/Users/b/Quandela/phasecraft/results/bm24_runs/multi_seed_ctyp_cann/06-24/run1/train12-tr100-te200-n12-18-seed0.json"
+      "json": "phasecraft/results/bm24_runs/multi_seed_ctyp_cann/06-24/run1/train12-tr100-te200-n12-18-seed0.json"
     },
     {
       "seed": 42,
@@ -34,13 +34,13 @@
       "status": "ok",
       "returncode": 0,
       "elapsed_s": 8993.408076047897,
-      "json": "/Users/b/Quandela/phasecraft/results/bm24_runs/multi_seed_ctyp_cann/06-24/run2/train12-tr100-te200-n12-18-seed42.json"
+      "json": "phasecraft/results/bm24_runs/multi_seed_ctyp_cann/06-24/run2/train12-tr100-te200-n12-18-seed42.json"
     },
     {
       "seed": 27,
       "stem": "train12-tr100-te200-n12-18",
       "status": "baseline",
-      "json": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json"
+      "json": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json"
     }
   ]
 }

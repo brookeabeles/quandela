@@ -325,5 +325,5 @@
   ],
   "total_elapsed_s": 9344.0,
   "recovered_from_log": "/tmp/obj_compare_ts100_te200.log",
-  "run_dir": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1"
+  "run_dir": "phasecraft/results/bm24_runs/06-09/run1"
 }

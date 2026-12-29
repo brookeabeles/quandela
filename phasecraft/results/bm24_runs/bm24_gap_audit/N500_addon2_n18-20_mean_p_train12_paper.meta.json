@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "kind": "bm24_gap_eval_rows",
-  "angles": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/angles_grid_existing.json",
-  "output": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/N500_addon2_n18-20_mean_p_train12_paper.csv",
+  "angles": "phasecraft/results/bm24_runs/bm24_gap_audit/angles_grid_existing.json",
+  "output": "phasecraft/results/bm24_runs/bm24_gap_audit/N500_addon2_n18-20_mean_p_train12_paper.csv",
   "k": 8,
   "r": 176.54,
   "n_values": [
@@ -25,7 +25,7 @@
     "X",
     "p_succ"
   ],
-  "seed_audit": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/N500_addon2_n18-20_mean_p_train12_paper.seed_audit.json",
+  "seed_audit": "phasecraft/results/bm24_runs/bm24_gap_audit/N500_addon2_n18-20_mean_p_train12_paper.seed_audit.json",
   "backend": "CPU via NumPy",
   "batched": false,
   "gpu_batch_size": 8
