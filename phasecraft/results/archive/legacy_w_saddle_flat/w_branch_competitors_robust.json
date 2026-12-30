@@ -38509,7 +38509,7 @@
   ],
   "metadata": {
     "timestamp": "2026-05-22T14:22:22.424356+00:00",
-    "command": "/Users/b/Quandela/phasecraft/continue_w_saddle_branch.py --r 1.0 --gamma-start -0.01 --gamma-stop -1.0 --num-points 100 --dps 80 --escalate --enclose-action --gamma-convention code_gamma_negative_seed_chamber --theorem-levels A,B --certificate-summary --out phasecraft/w_branch_r1_neg_gamma.json --plot phasecraft/w_branch_r1_neg_gamma.png",
+    "command": "phasecraft/continue_w_saddle_branch.py --r 1.0 --gamma-start -0.01 --gamma-stop -1.0 --num-points 100 --dps 80 --escalate --enclose-action --gamma-convention code_gamma_negative_seed_chamber --theorem-levels A,B --certificate-summary --out phasecraft/w_branch_r1_neg_gamma.json --plot phasecraft/w_branch_r1_neg_gamma.png",
     "gamma_start": -0.01,
     "gamma_stop": -1.0,
     "num_points": 100,

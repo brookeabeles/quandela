@@ -18,12 +18,9 @@ phasecraft/w_saddle/
     ...
 ```
 
-Parent shims (optional, for old habits):  
-`phasecraft/krawczyk_w_saddle.py`, `continue_w_saddle_branch.py`, `competitor_branch_tracking.py`, `run_w_saddle.py`
-
-Proof wording: `phasecraft/certificate_language.py` (not in this folder).
-
----
+[Certificate wording](../../lib/certificates/certificate_language.py) describes
+local guarantees. The [saved runs](../../results/w_saddle_runs/) are separate
+from newly generated runs.
 
 ## Commands (from repo root)
 
@@ -36,14 +33,12 @@ Proof wording: `phasecraft/certificate_language.py` (not in this folder).
 | `python -m phasecraft.w_saddle resolve --sweep-in ... --seed-branch-in ...` | Match competitors into sheets, optional crossing refine |
 | `python -m phasecraft.w_saddle track ...` | Continue one competitor sheet from sweep anchors |
 | `python -m phasecraft.w_saddle pipeline --preset r1-neg-gamma --plots` | **continue → sweep → resolve** into `runs/` |
-| `make -f phasecraft/Makefile.w_saddle pipeline` | Same as pipeline preset |
+| `make -f phasecraft/experiments/w_saddle/Makefile.w_saddle pipeline` | Same as pipeline preset |
 | `python -m phasecraft.w_saddle.core --selftest` | Memo identities + small-γ certification smoke |
 
-### Match / beat the May 2026 robust study (recommended)
+### Reproduce the May 2026 sweep settings
 
 ```bash
-cd /path/to/Quandela   # repo root
-
 python -m phasecraft.w_saddle pipeline \
   --preset r1-neg-gamma --robust-sweep \
   --r 1.0 --dps 80 --competitor-starts 500 --seed 0 \
@@ -58,7 +53,7 @@ This is the robust workflow in one shot:
 
 Writes under a new `runs/runN/` (e.g. `run3/seed_r1_neg_gamma.json`, `run3/competitors_robust.json`, …).
 
-Or: `make -f phasecraft/Makefile.w_saddle pipeline-robust`
+Or: `make -f phasecraft/experiments/w_saddle/Makefile.w_saddle pipeline-robust`
 
 Reuse a run folder: `python -m phasecraft.w_saddle pipeline --run 2 --plots …`
 
@@ -113,18 +108,18 @@ python -m phasecraft.w_saddle resolve \
 | **mpmath** (`iv`) | Rigorous interval Krawczyk + divisor bounds |
 | **matplotlib** | PNG plots (optional; only when `--plot` / `--plots`) |
 | **`symmetry_reduction.core`** (`compute_b_s`) | Cross-check Δ vs general nontrivial-index formula in tests |
-| **`phasecraft.certificate_language`** | JSON proof metadata (local import) |
+| **`phasecraft.lib.certificates.certificate_language`** | JSON proof metadata (local import) |
 
 Not used by this pipeline: Julia certifiers, `krawczyk_p1_roots` (old **z** variables), QAOA training code.
 
 ---
 
-## Outsourcing / scope
+## Scope
 
 - **In scope:** Local Krawczyk box per (r, γ), discrete γ meshes, competitor **diagnostics** (Re Φ gaps).
 - **Out of scope:** Interval-in-γ tubes (unless you add tube certs), Stokes/PL dominance, global uniqueness, QAOA exponent proofs.
 
-Old flat outputs under `phasecraft/w_branch_*` are from earlier runs; new runs should use `w_saddle/runs/`.
+Old flat outputs under `phasecraft/results/archive/legacy_w_saddle_flat/` are from earlier runs; new runs should use `w_saddle/runs/`.
 
 ---
 

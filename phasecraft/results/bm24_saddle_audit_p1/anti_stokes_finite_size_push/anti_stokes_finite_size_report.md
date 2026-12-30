@@ -42,7 +42,7 @@ The refined transition scan separates algebraic high-Re competitors from physica
 
 ## Files
 
-- dense exact cache: `/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/dense_finite_n_window.json`
+- dense exact cache: `phasecraft/experiments/bm24_saddle_audit_p1/results/anti_stokes_finite_size_push/dense_finite_n_window.json`
 - `anti_stokes_dense_window.png`
 - `finite_size_drift_to_anti_stokes.png`
 - `gamma_cross_vs_inverse_n_misidentification.png`

@@ -3,7 +3,7 @@ W-saddle proof pipeline: gamma continuation, competitor sweeps, branch resolutio
 
 Run: ``python -m phasecraft.w_saddle <subcommand> --help``
 Core interval math: ``phasecraft.w_saddle.core``
-Certificate wording: ``phasecraft.certificate_language``
+Certificate wording: ``phasecraft.lib.certificates.certificate_language``
 Outputs: ``phasecraft/w_saddle/runs/``
 
 Merges the former ``continue_w_saddle_branch`` and ``competitor_branch_tracking`` modules.

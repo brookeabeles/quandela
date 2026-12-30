@@ -151,7 +151,7 @@
     }
   },
   "run_meta": {
-    "shell_command": "/Users/b/miniforge3/bin/python phasecraft/bm24_qaoa_sim.py --benchmark --n-min 10 --n-max 12 --k 8 --r 176.54 --test-size 30 --seed 27 --algorithms lr_qaoa walksat walksatlm --depth 4 --lr-dgamma -1.7041902893185668 --lr-dbeta 1.094597308929919 --walksat-noise 0.5 --walksatlm-noise 0.5",
+    "shell_command": "python phasecraft/bm24_qaoa_sim.py --benchmark --n-min 10 --n-max 12 --k 8 --r 176.54 --test-size 30 --seed 27 --algorithms lr_qaoa walksat walksatlm --depth 4 --lr-dgamma -1.7041902893185668 --lr-dbeta 1.094597308929919 --walksat-noise 0.5 --walksatlm-noise 0.5",
     "argv": [
       "phasecraft/bm24_qaoa_sim.py",
       "--benchmark",
@@ -182,8 +182,8 @@
       "--walksatlm-noise",
       "0.5"
     ],
-    "cwd": "/Users/b/Quandela",
-    "python": "/Users/b/miniforge3/bin/python",
+    "cwd": ".",
+    "python": "python",
     "mode": "benchmark",
     "algorithms": [
       "lr_qaoa",

@@ -267,9 +267,9 @@
     }
   ],
   "figures": [
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/refined_transition_scan/refined_transition_map.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/refined_transition_scan/refined_decoy_pressure_and_exact_gap.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/refined_transition_scan/refined_boundary_curve.png"
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/refined_transition_scan/refined_transition_map.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/refined_transition_scan/refined_decoy_pressure_and_exact_gap.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/refined_transition_scan/refined_boundary_curve.png"
   ],
-  "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/refined_transition_scan/refined_transition_scan_report.md"
+  "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/refined_transition_scan/refined_transition_scan_report.md"
 }

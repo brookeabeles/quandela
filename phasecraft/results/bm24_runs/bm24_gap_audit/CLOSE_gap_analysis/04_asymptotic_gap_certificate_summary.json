@@ -1,5 +1,5 @@
 {
-  "csv": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/N500_n12-20_all.csv",
+  "csv": "phasecraft/results/bm24_runs/bm24_gap_audit/N500_n12-20_all.csv",
   "objective": "mean_p",
   "tail_n_min": 16,
   "bootstrap": 1000,
@@ -2906,12 +2906,12 @@
     }
   ],
   "outputs": {
-    "mechanism_png": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/04_asymptotic_gap_certificate.png",
-    "mechanism_pdf": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/04_asymptotic_gap_certificate.pdf",
-    "diagnostics_png": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/05_cumulant_tail_diagnostics.png",
-    "diagnostics_pdf": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/05_cumulant_tail_diagnostics.pdf",
-    "tilted_png": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/06_tilted_variance_diagnostics.png",
-    "tilted_pdf": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/06_tilted_variance_diagnostics.pdf",
-    "theory_note": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/04_asymptotic_gap_theory.md"
+    "mechanism_png": "phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/04_asymptotic_gap_certificate.png",
+    "mechanism_pdf": "phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/04_asymptotic_gap_certificate.pdf",
+    "diagnostics_png": "phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/05_cumulant_tail_diagnostics.png",
+    "diagnostics_pdf": "phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/05_cumulant_tail_diagnostics.pdf",
+    "tilted_png": "phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/06_tilted_variance_diagnostics.png",
+    "tilted_pdf": "phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/06_tilted_variance_diagnostics.pdf",
+    "theory_note": "phasecraft/results/bm24_runs/bm24_gap_audit/CLOSE_gap_analysis/04_asymptotic_gap_theory.md"
   }
 }

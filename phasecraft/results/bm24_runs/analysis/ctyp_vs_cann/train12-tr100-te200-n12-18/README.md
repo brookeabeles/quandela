@@ -1,6 +1,6 @@
 # c_typ vs c_ann analysis
 
-Source: `/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json`
+Source: `phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json`
 Rebenchmarked: True
 
 ## Definitions

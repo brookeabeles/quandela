@@ -1,5 +1,5 @@
 {
-  "plot": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/run_seed_branch_g-2pi/competitor_dominance/gamma_vs_algebraic_and_branch_valid_gap_v2.png",
+  "plot": "phasecraft/results/bm24_saddle_audit_p1/run_seed_branch_g-2pi/competitor_dominance/gamma_vs_algebraic_and_branch_valid_gap_v2.png",
   "anchor_gamma": -0.83,
   "n_branch_steps": 196,
   "n_algebraic_keys": 26,

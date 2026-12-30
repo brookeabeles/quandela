@@ -32,13 +32,13 @@ def patched_gbs_path() -> Path:
 
 
 def bm24_qaoa_sim_cli_path() -> Path:
-    """Stable CLI entrypoint (compat shim at package root)."""
-    return phasecraft_root() / "bm24_qaoa_sim.py"
+    """Stable CLI entrypoint."""
+    return phasecraft_root() / "lib/sim/bm24_qaoa_sim.py"
 
 
 def train_lr_cli_path() -> Path:
-    """Stable training CLI entrypoint (compat shim at package root)."""
-    return phasecraft_root() / "train_lr_notebook_protocol.py"
+    """Stable training CLI entrypoint."""
+    return phasecraft_root() / "experiments/lr_scaling/train_lr_notebook_protocol.py"
 
 
 def lr_train_optimal_angles_legacy_path() -> Path:

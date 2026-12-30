@@ -1,6 +1,6 @@
 {
   "physical_phase_diagram": {
-    "path": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/physical_dominance_phase_diagram_beta_gamma.png",
+    "path": "phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/physical_dominance_phase_diagram_beta_gamma.png",
     "beta_opt_rows": [
       [
         -0.05,
@@ -107,7 +107,7 @@
     "phi_pref": -0.6896093750000001
   },
   "anti_stokes": {
-    "path": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/anti_stokes_crossing_gamma.png",
+    "path": "phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/anti_stokes_crossing_gamma.png",
     "crossings_from_delta_re": [
       -1.830842334140663,
       -1.69802612700208,
@@ -119,7 +119,7 @@
     "max_delta_im_mod": 0.2761384487030085
   },
   "finite_n_drift": {
-    "path": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/finite_n_crossing_drift.png",
+    "path": "phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/finite_n_crossing_drift.png",
     "rows": [
       {
         "n": 12,
@@ -142,7 +142,7 @@
     "warning": "Uses already-computed push_further_analysis values; treat the line fit as a visual guide only."
   },
   "algebraic_vs_physical": {
-    "path": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/algebraic_vs_physical_saddles_scatter.png",
+    "path": "phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/algebraic_vs_physical_saddles_scatter.png",
     "num_competitor_points": 965,
     "num_high_re_bad_exact_match": 85,
     "num_low_gap_near_real_phase": 1,
@@ -156,18 +156,18 @@
     ]
   },
   "large_gamma_plateau": {
-    "path": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/large_gamma_plateau.png",
+    "path": "phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/large_gamma_plateau.png",
     "merged_rmse_large_gamma": 0.006094761846086822,
     "seed_rmse_large_gamma": 1.313618547018219,
     "phi_pref": -0.6896093750000001
   },
   "branch_43_46_pair": {
-    "path": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/branch_43_46_pair_diagnostic.png",
+    "path": "phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/branch_43_46_pair_diagnostic.png",
     "shared_gamma_count": 148,
     "max_abs_re_difference": 0.0019648834826715422,
     "median_abs_re_difference": 1.4796196838606258e-08,
     "median_abs_im_sum": 1.3598291930290117e-15,
     "interpretation": "Two z-distinct conjugate/symmetric saddles with nearly identical Re action over their overlap; merge for exponent envelopes, keep both for amplitude/interference questions."
   },
-  "report_path": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/groundbreaking_push_report.md"
+  "report_path": "phasecraft/experiments/bm24_saddle_audit_p1/results/push_groundbreaking/groundbreaking_push_report.md"
 }

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "source": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/physically_possible_refined.json",
+    "source": "phasecraft/results/bm24_saddle_audit_p1/physically_possible_refined/physically_possible_refined.json",
     "criterion": "Delta E = E_max_possible_competitor - E_seed = 0, with E_comp <= 0",
     "caveat": "Envelope anti-Stokes candidates, not branch intersection proofs."
   },
@@ -489,8 +489,8 @@
     }
   ],
   "figures": [
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/possible_anti_stokes/possible_anti_stokes_envelope.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/possible_anti_stokes/possible_anti_stokes_brackets.png"
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/possible_anti_stokes/possible_anti_stokes_envelope.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/possible_anti_stokes/possible_anti_stokes_brackets.png"
   ],
-  "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/possible_anti_stokes/possible_anti_stokes_report.md"
+  "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/possible_anti_stokes/possible_anti_stokes_report.md"
 }

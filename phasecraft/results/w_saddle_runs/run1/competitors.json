@@ -27022,7 +27022,7 @@
   ],
   "metadata": {
     "timestamp": "2026-05-25T14:53:16.773879+00:00",
-    "command": "/Users/b/Quandela/phasecraft/w_saddle/__main__.py pipeline --preset r1-neg-gamma --r 1.0 --dps 80 --plots",
+    "command": "phasecraft/w_saddle/__main__.py pipeline --preset r1-neg-gamma --r 1.0 --dps 80 --plots",
     "subcommand": "continue",
     "dps": 80,
     "escalate": true,

@@ -758,8 +758,8 @@
     }
   ],
   "figures": [
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_tracker/pl_homotopy_stokes_anti_stokes.png",
-    "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_tracker/pl_homotopy_exact_gap_switch.png"
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_tracker/pl_homotopy_stokes_anti_stokes.png",
+    "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_tracker/pl_homotopy_exact_gap_switch.png"
   ],
-  "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_tracker/pl_homotopy_tracker_report.md"
+  "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_tracker/pl_homotopy_tracker_report.md"
 }

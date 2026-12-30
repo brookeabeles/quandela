@@ -22,7 +22,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 
-_OUT_DIR = _PHASECRAFT / "THESIS-FINAL GRAPHS"
+_OUT_DIR = _PHASECRAFT / "THESIS-FINAL-GRAPHS"
 _ANALYSIS_DIR = _PHASECRAFT / "results/bm24_runs/analysis/p100_most_complete"
 _CLASSICAL_JSON = _PHASECRAFT / "results/bm24_runs/06-09/run1/walksat_walksatlm_n12-20_te200.json"
 _RUNS = [

@@ -25,7 +25,7 @@
     ],
     "lr_beta_schedule": "decreasing"
   },
-  "run_dir": "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit",
+  "run_dir": "phasecraft/results/bm24_runs/bm24_gap_audit",
   "angles": [
     {
       "angle_id": "mean_p|train_n=12|p=2",
@@ -44,7 +44,7 @@
         -1.77649
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -70,7 +70,7 @@
         -1.68016
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -106,7 +106,7 @@
         -1.61155
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -162,7 +162,7 @@
         -1.55047
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -278,7 +278,7 @@
         -1.3778
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -298,7 +298,7 @@
         -1.87108
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -324,7 +324,7 @@
         -1.84909
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -360,7 +360,7 @@
         -1.64898
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -416,7 +416,7 @@
         -1.60323
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -532,7 +532,7 @@
         -1.42242
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -552,7 +552,7 @@
         -1.7445407881123725
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -578,7 +578,7 @@
         -1.6151803414250507
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -614,7 +614,7 @@
         -1.5490470126870117
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -670,7 +670,7 @@
         -1.4699865275911022
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -786,7 +786,7 @@
         -1.2764379302282343
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -806,7 +806,7 @@
         -1.7151374759136464
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -832,7 +832,7 @@
         -1.4047975833168846
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -868,7 +868,7 @@
         -1.5156676026353346
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -924,7 +924,7 @@
         -1.4766668065883608
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     },
     {
@@ -1040,7 +1040,7 @@
         -1.1455686394280304
       ],
       "beta_schedule": "decreasing",
-      "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
+      "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18.json",
       "source_kind": "run_json"
     }
   ],

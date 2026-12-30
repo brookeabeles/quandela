@@ -1,5 +1,5 @@
 """
-Tests for phasecraft/picard_lefschetz.py
+Tests for phasecraft/lib/saddles/picard_lefschetz.py
 
 Covers:
   - Phi computation reproducibility on a synthetic saddle
@@ -23,7 +23,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from phasecraft.picard_lefschetz import (
+from phasecraft.lib.saddles.picard_lefschetz import (
     SaddleInfo,
     compute_phi,
     detect_conjugate_pairs,
@@ -36,8 +36,9 @@ from phasecraft.picard_lefschetz import (
 # Fixtures
 # ---------------------------------------------------------------------------
 
-P1_JSON = REPO_ROOT / "phasecraft" / "p1_krawczyk_sampled_roots_3000starts_seed0.json"
-P2_JSON = REPO_ROOT / "phasecraft" / "p2_krawczyk_rigorous_roots_5000starts_seed0.json"
+ROOTS = REPO_ROOT / "phasecraft/results/archive/og_krawczyk_data"
+P1_JSON = ROOTS / "p1_krawczyk_sampled_roots_3000starts_seed0.json"
+P2_JSON = ROOTS / "p2_krawczyk_rigorous_roots_5000starts_seed0.json"
 
 
 # ---------------------------------------------------------------------------

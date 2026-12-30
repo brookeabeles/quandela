@@ -986,8 +986,8 @@
     }
   ],
   "figures": {
-    "atlas": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/global_beta_robustness/global_beta_robustness_atlas.png",
-    "boundary_reliability": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/global_beta_robustness/global_beta_boundary_reliability.png",
-    "representative_slices": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/global_beta_robustness/global_beta_representative_slices.png"
+    "atlas": "phasecraft/experiments/bm24_saddle_audit_p1/results/global_beta_robustness/global_beta_robustness_atlas.png",
+    "boundary_reliability": "phasecraft/experiments/bm24_saddle_audit_p1/results/global_beta_robustness/global_beta_boundary_reliability.png",
+    "representative_slices": "phasecraft/experiments/bm24_saddle_audit_p1/results/global_beta_robustness/global_beta_representative_slices.png"
   }
 }

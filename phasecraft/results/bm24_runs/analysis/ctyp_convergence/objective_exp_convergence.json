@@ -89,5 +89,5 @@
       "ssr": 0.0005730043531455759
     }
   ],
-  "output": "/Users/b/Quandela/phasecraft/results/bm24_runs/analysis/ctyp_convergence/objective_exp_convergence.png"
+  "output": "phasecraft/results/bm24_runs/analysis/ctyp_convergence/objective_exp_convergence.png"
 }

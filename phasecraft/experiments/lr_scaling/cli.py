@@ -6,3 +6,6 @@ from phasecraft.experiments.lr_scaling.train_lr_notebook_protocol import main
 
 __all__ = ["main"]
 
+
+if __name__ == "__main__":
+    main()

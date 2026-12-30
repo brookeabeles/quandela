@@ -11,7 +11,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from phasecraft.competitor_branch_tracking import (
+from phasecraft.experiments.w_saddle.workflow import (
     STATUS_COMPETITOR_CERTIFIED_LOCAL,
     STATUS_COMPETITOR_PL_ACTIVE,
     STATUS_SEED_CERTIFIED_LOCAL,
@@ -166,7 +166,7 @@ def test_boxes_disjoint():
 
 
 def test_same_sheet_diagnosis_and_merge():
-    from phasecraft.competitor_branch_tracking import BranchPoint, CompetitorBranch
+    from phasecraft.experiments.w_saddle.workflow import BranchPoint, CompetitorBranch
 
     def pt(bid, g, re, w_shift=0.0):
         return BranchPoint(

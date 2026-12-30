@@ -1,0 +1,5 @@
+# Keep generated results available for review without counting them as source.
+phasecraft/results/** linguist-generated=true
+phasecraft/THESIS-FINAL-GRAPHS/** linguist-generated=true
+phasecraft/qaoa-reg/results/** linguist-generated=true
+phasecraft/results/**/*.md linguist-generated=false

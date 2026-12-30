@@ -50,7 +50,7 @@
     "force_cpu": false,
     "batch_on_cpu": false,
     "require_gpu": true,
-    "output_dir": "/home/qdmin/quandela/phasecraft/phasecraft/results/gpu_qaoa_vs_lr",
+    "output_dir": "phasecraft/results/gpu_qaoa_vs_lr",
     "run_stem": "smoke-qaoa-vs-lr-gpu"
   },
   "trace": [

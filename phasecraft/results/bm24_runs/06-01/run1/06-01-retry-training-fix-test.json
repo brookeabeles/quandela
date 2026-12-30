@@ -37,7 +37,7 @@
     "eval_aggregation": "median",
     "annotate_first_win": false,
     "eval_train_retries": 3,
-    "output_dir": "/Users/b/Quandela/phasecraft/bm24_runs",
+    "output_dir": "phasecraft/bm24_runs",
     "run_stem": "06-01-retry-training-fix-test",
     "auto_resume": true,
     "recover_from": null

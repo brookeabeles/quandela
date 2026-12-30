@@ -1,6 +1,6 @@
 {
   "csv": [
-    "/Users/b/Quandela/phasecraft/results/bm24_runs/bm24_gap_audit/N500_n12-20_all.csv"
+    "phasecraft/results/bm24_runs/bm24_gap_audit/N500_n12-20_all.csv"
   ],
   "objective": "mean_p",
   "train_n": 12,

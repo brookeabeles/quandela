@@ -1,5 +1,5 @@
 {
-  "source": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18-per_n-n19-20.json",
+  "source": "phasecraft/results/bm24_runs/06-09/run4/train16-tr100-te200-n12-18-per_n-n19-20.json",
   "test_size": 200,
   "extra_ns": [
     19,

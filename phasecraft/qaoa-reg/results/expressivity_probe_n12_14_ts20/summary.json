@@ -24,9 +24,9 @@
     "note": "Finite-size expressivity probe only; not an asymptotic production benchmark."
   },
   "run_files": [
-    "/Users/b/Quandela/phasecraft/qaoa-reg/results/expressivity-qaoa-vs-lr-n12-14-ts20-seed31415.json",
-    "/Users/b/Quandela/phasecraft/qaoa-reg/results/expressivity-qaoa-vs-lr-n12-14-ts20-seed12345.json",
-    "/Users/b/Quandela/phasecraft/qaoa-reg/results/expressivity-qaoa-vs-lr-n12-14-ts20-seed424242.json"
+    "phasecraft/qaoa-reg/results/expressivity-qaoa-vs-lr-n12-14-ts20-seed31415.json",
+    "phasecraft/qaoa-reg/results/expressivity-qaoa-vs-lr-n12-14-ts20-seed12345.json",
+    "phasecraft/qaoa-reg/results/expressivity-qaoa-vs-lr-n12-14-ts20-seed424242.json"
   ],
   "rows": [
     {

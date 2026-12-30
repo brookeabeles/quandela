@@ -7187,6 +7187,6 @@
       ]
     }
   ],
-  "figure": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_beta_sweep/pl_beta_sweep_alignment.png",
-  "report": "/Users/b/Quandela/phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_beta_sweep/pl_beta_sweep_report.md"
+  "figure": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_beta_sweep/pl_beta_sweep_alignment.png",
+  "report": "phasecraft/experiments/bm24_saddle_audit_p1/results/pl_homotopy_beta_sweep/pl_beta_sweep_report.md"
 }

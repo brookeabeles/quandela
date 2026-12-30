@@ -1,5 +1,5 @@
 {
-  "run_json": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
+  "run_json": "phasecraft/results/bm24_runs/06-09/run1/train12-tr100-te200-n12-18.json",
   "eval_n": 12,
   "test_size": 30,
   "num_bootstrap": 100,

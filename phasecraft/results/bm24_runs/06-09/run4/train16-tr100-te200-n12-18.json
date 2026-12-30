@@ -1,6 +1,6 @@
 {
   "stem": "06-09_1912-train16-tr100-te200-n14-18",
-  "run_dir": "/Users/b/Quandela/phasecraft/results/bm24_runs/06-09/run1",
+  "run_dir": "phasecraft/results/bm24_runs/06-09/run1",
   "config": {
     "k": 8,
     "r": 176.54,

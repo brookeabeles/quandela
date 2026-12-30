@@ -1,19 +1,13 @@
-# Open Questions
+# Open research questions
 
-Keep this list sharp. Every question should be answerable by theory, code,
-compute, or supervisor feedback.
-
-| ID | Question | Type | Owner | Next action | Status |
-|----|----------|------|-------|-------------|--------|
-| Q-001 | Which curated figures in `results/best/` are thesis-ready, and what runs generated them? | provenance | me | Fill `docs/result_curation.md`. | open |
-| Q-002 | Where exactly does the local implementation of BM24 Eq. A10 live? | code map | me | Linked in `docs/bm24_reading_notes.md`; next confirm thesis citation wording. | resolved |
-| Q-003 | Which saddle claims require contour dominance rather than local certification? | theory | me/supervisor | Mark affected thesis claims in the ledger. | open |
-
-## Status Labels
-
-| Status | Meaning |
-|--------|---------|
-| `open` | Needs work. |
-| `waiting` | Waiting on supervisor, compute, or external input. |
-| `resolved` | Answer is written down with evidence. |
-| `dropped` | No longer relevant. |
+- **Scaling.** How sensitive is the separation between the two
+  [fitted exponents](thesis_claim_ledger.md#finite-size-scaling) to the choice
+  of training seed, training size, and evaluation window? The reported
+  half-sample errors vary the evaluation instances only.
+- **Continuation.** Can the [sampled roots](../results/bm24_saddle_audit_p1/RUN_INDEX.md)
+  be enclosed continuously between adjacent values of γ?
+- **Contour contributions.** Which locally certified roots actually contribute
+  to the integral? The [diagnostic comparisons](../results/bm24_saddle_audit_p1/physically_possible_refined/diagnostics.md)
+  leave intersection numbers undetermined.
+- **Conditioning.** Can the [small-γ solver](../../docs/saddle-solver.md)
+  reach larger angles while retaining small residuals?

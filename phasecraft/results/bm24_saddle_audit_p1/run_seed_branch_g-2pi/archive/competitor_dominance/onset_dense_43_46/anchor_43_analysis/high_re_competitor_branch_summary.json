@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "source_summary": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/run_seed_branch_g-2pi/competitor_dominance/competitor_dominance_summary.json",
-    "continuation_json": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/run_seed_branch_g-2pi/seed_branch_continuation.json",
+    "source_summary": "phasecraft/results/bm24_saddle_audit_p1/run_seed_branch_g-2pi/competitor_dominance/competitor_dominance_summary.json",
+    "continuation_json": "phasecraft/results/bm24_saddle_audit_p1/run_seed_branch_g-2pi/seed_branch_continuation.json",
     "gammas": [
       -0.3,
       -0.6,
@@ -629,7 +629,7 @@
   "branch_anchor_track": {
     "anchor_branch_id": 43,
     "anchor_gamma": -1.0,
-    "resolved_json": "/Users/b/Quandela/phasecraft/results/bm24_saddle_audit_p1/run_seed_branch_g-2pi/competitor_dominance/z_robust_full/resolved_robust_z.json",
+    "resolved_json": "phasecraft/results/bm24_saddle_audit_p1/run_seed_branch_g-2pi/competitor_dominance/z_robust_full/resolved_robust_z.json",
     "track": [
       {
         "gamma": -0.3,

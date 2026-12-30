@@ -49,7 +49,7 @@
     "gpu_batch_size": 32,
     "force_cpu": true,
     "batch_on_cpu": false,
-    "output_dir": "/Users/b/Quandela/phasecraft/qaoa-reg/results",
+    "output_dir": "phasecraft/qaoa-reg/results",
     "run_stem": "smoke"
   },
   "trace": [

@@ -135,6 +135,33 @@ const CANVAS_SIZE = 480
 const NUM_SAMPLES = 1200
 const EPSILON_ARC = 0.1
 
+// Canvas applies one stroke style per path. Start a new path at each arc boundary.
+function drawContour(ctx, points, field, project) {
+  ctx.lineWidth = 2.5
+  ctx.beginPath()
+  ctx.moveTo(...project(points[0][field]))
+  for (let i = 1; i < points.length; i++) {
+    const point = points[i]
+    const pixel = project(point[field])
+    ctx.lineTo(...pixel)
+    if (point.good !== points[i - 1].good || i === points.length - 1) {
+      ctx.strokeStyle = points[i - 1].good ? COLORS.good : COLORS.bad
+      ctx.stroke()
+      ctx.beginPath()
+      ctx.moveTo(...pixel)
+    }
+  }
+}
+
+function canvasPoint(event) {
+  const canvas = event.currentTarget
+  const { left, top } = canvas.getBoundingClientRect()
+  return [
+    (event.clientX - left - canvas.clientLeft) * canvas.width / canvas.clientWidth,
+    (event.clientY - top - canvas.clientTop) * canvas.height / canvas.clientHeight,
+  ]
+}
+
 export default function ArgumentPrincipleViz() {
   const [gammaTilde, setGammaTilde] = useState(2 * Math.PI)
   const [R, setR] = useState(5)
@@ -175,17 +202,8 @@ export default function ArgumentPrincipleViz() {
     [poles, R]
   )
 
-  const explanation = useMemo(() => {
-    const small = gammaTilde < Math.PI
-    const large = gammaTilde > 4
-    let text = ''
-    if (small) text = 'At small γ̃, the poles are far apart and G(θ) is small everywhere on C_R. The image curve nearly matches the ideal circle −θ/2.'
-    else if (large) text = 'At large γ̃, the poles are dense and G(θ) creates large distortions on the bad arcs (red). But the good arcs (blue) still force the curve to wind around the origin.'
-    else text = 'On the good arcs (blue), Φ′(θ) ≈ −θ/2; on the bad arcs (orange), G(θ) can be large. The winding number stays nonzero.'
-    const zeros = winding + polesInside
-    text += ` Winding number = ${winding}. Since there are ${polesInside} poles inside C_R, there must be at least ${zeros} zeros of Φ′ inside C_R — i.e., at least ${zeros} saddle points.`
-    return text
-  }, [gammaTilde, winding, polesInside])
+  const zeros = winding + polesInside
+  const explanation = `The sampled winding number is ${winding}. Adding the ${polesInside} poles inside the circle gives an estimated zero count of ${zeros}, including multiplicities. The estimate can be unreliable near a zero or pole on the contour.`
 
   const toThetaPx = useCallback(
     (theta) => {
@@ -278,16 +296,7 @@ export default function ArgumentPrincipleViz() {
       ctx.fillText('Re(θ)', CANVAS_SIZE - 50, oy - 8)
       ctx.fillText('Im(θ)', ox - 8, 20)
 
-      for (let i = 0; i < contourData.length; i++) {
-        const { theta, good } = contourData[i]
-        const [x, y] = toThetaPx(theta)
-        ctx.strokeStyle = good ? COLORS.good : COLORS.bad
-        ctx.lineWidth = 2.5
-        if (i === 0) ctx.beginPath()
-        else ctx.lineTo(x, y)
-      }
-      ctx.closePath()
-      ctx.stroke()
+      drawContour(ctx, contourData, 'theta', toThetaPx)
 
       poles.forEach(({ pos }) => {
         const [px, py] = toThetaPx(pos)
@@ -408,16 +417,7 @@ export default function ArgumentPrincipleViz() {
       ctx.stroke()
       ctx.setLineDash([])
 
-      for (let i = 0; i < contourData.length; i++) {
-        const { fp, good } = contourData[i]
-        const [x, y] = toImagePx(fp)
-        ctx.strokeStyle = good ? COLORS.good : COLORS.bad
-        ctx.lineWidth = 2.5
-        if (i === 0) ctx.beginPath()
-        else ctx.lineTo(x, y)
-      }
-      ctx.closePath()
-      ctx.stroke()
+      drawContour(ctx, contourData, 'fp', toImagePx)
 
       ctx.fillStyle = COLORS.origin
       ctx.beginPath()
@@ -492,10 +492,7 @@ export default function ArgumentPrincipleViz() {
 
   const handleThetaMouse = useCallback(
     (e) => {
-      const rect = e.currentTarget.getBoundingClientRect()
-      const px = e.clientX - rect.left
-      const py = e.clientY - rect.top
-      const theta = fromThetaPx(px, py)
+      const theta = fromThetaPx(...canvasPoint(e))
       setHoverTheta(theta)
     },
     [fromThetaPx]
@@ -505,10 +502,7 @@ export default function ArgumentPrincipleViz() {
 
   const handleThetaClick = useCallback(
     (e) => {
-      const rect = e.currentTarget.getBoundingClientRect()
-      const px = e.clientX - rect.left
-      const py = e.clientY - rect.top
-      const theta = fromThetaPx(px, py)
+      const theta = fromThetaPx(...canvasPoint(e))
       setTestPoints((prev) => [...prev.slice(-4), theta])
     },
     [fromThetaPx]
@@ -517,17 +511,20 @@ export default function ArgumentPrincipleViz() {
   return (
     <div className="min-h-screen p-4 md:p-6" style={{ background: COLORS.bg }}>
       <h1 className="text-xl md:text-2xl font-semibold text-center text-white mb-4">
-        The Argument Principle: Why Saddle Points Always Exist
+        Counting saddle points with the argument principle
       </h1>
+      <p className="text-sm text-gray-300 text-center mb-5">
+        Press Play to trace the circle and its image. Click the domain to mark a point on both plots.
+      </p>
 
       <div className="flex flex-col lg:flex-row gap-4 justify-center items-start max-w-6xl mx-auto">
-        <div className="flex-shrink-0">
+        <div className="w-full max-w-[480px] mx-auto min-w-0">
           <div className="text-sm text-gray-400 mb-1">θ-plane (domain)</div>
           <canvas
             ref={thetaCanvasRef}
             width={CANVAS_SIZE}
             height={CANVAS_SIZE}
-            className="border border-gray-700 rounded cursor-crosshair"
+            className="w-full h-auto border border-gray-700 rounded cursor-crosshair"
             onMouseMove={handleThetaMouse}
             onMouseLeave={handleThetaLeave}
             onClick={handleThetaClick}
@@ -540,13 +537,13 @@ export default function ArgumentPrincipleViz() {
             </div>
           )}
         </div>
-        <div className="flex-shrink-0">
+        <div className="w-full max-w-[480px] mx-auto min-w-0">
           <div className="text-sm text-gray-400 mb-1">Φ′-plane (image)</div>
           <canvas
             ref={imageCanvasRef}
             width={CANVAS_SIZE}
             height={CANVAS_SIZE}
-            className="border border-gray-700 rounded"
+            className="w-full h-auto border border-gray-700 rounded"
           />
         </div>
       </div>
@@ -554,9 +551,9 @@ export default function ArgumentPrincipleViz() {
       <div className="max-w-6xl mx-auto mt-6 space-y-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
           <div>
-            <label className="block text-sm text-gray-400 mb-1">γ̃ [0.1, 8π]</label>
+            <label htmlFor="gamma" className="block text-sm text-gray-400 mb-1">γ̃ [0.1, 8π]</label>
             <input
-              type="range"
+              id="gamma" type="range"
               min={0.1}
               max={8 * Math.PI}
               step={0.05}
@@ -570,9 +567,9 @@ export default function ArgumentPrincipleViz() {
             </span>
           </div>
           <div>
-            <label className="block text-sm text-gray-400 mb-1">R [1, 15]</label>
+            <label htmlFor="radius" className="block text-sm text-gray-400 mb-1">R [1, 15]</label>
             <input
-              type="range"
+              id="radius" type="range"
               min={1}
               max={15}
               step={0.2}
@@ -583,9 +580,9 @@ export default function ArgumentPrincipleViz() {
             <span className="text-xs font-mono text-gray-500">{R.toFixed(1)}</span>
           </div>
           <div>
-            <label className="block text-sm text-gray-400 mb-1">β (rad)</label>
+            <label htmlFor="beta" className="block text-sm text-gray-400 mb-1">β (rad)</label>
             <input
-              type="range"
+              id="beta" type="range"
               min={-Math.PI + 0.1}
               max={-0.1}
               step={0.05}
@@ -623,9 +620,9 @@ export default function ArgumentPrincipleViz() {
           </div>
         </div>
         <div>
-          <label className="block text-sm text-gray-400 mb-1">Speed</label>
+          <label htmlFor="speed" className="block text-sm text-gray-400 mb-1">Speed</label>
           <input
-            type="range"
+            id="speed" type="range"
             min={0.25}
             max={3}
             step={0.25}
@@ -638,10 +635,16 @@ export default function ArgumentPrincipleViz() {
 
       <div className="max-w-6xl mx-auto mt-6 p-4 rounded border border-gray-700 bg-gray-900/50">
         <p className="text-sm text-gray-300 leading-relaxed">{explanation}</p>
+        <p className="mt-2 text-sm">
+          <span className="text-emerald-400">Green dots</span> mark numerical saddle candidates.
+          <span className="text-rose-400"> Red crosses</span> mark poles.
+          Blue and orange identify corresponding arcs in the two plots.
+        </p>
       </div>
 
       <div className="max-w-6xl mx-auto mt-4">
         <button
+          aria-expanded={mathOpen}
           onClick={() => setMathOpen((o) => !o)}
           className="text-sm text-cyan-400 hover:text-cyan-300"
         >
@@ -650,10 +653,10 @@ export default function ArgumentPrincipleViz() {
         {mathOpen && (
           <div className="mt-2 p-4 rounded border border-gray-700 bg-gray-900/30 font-mono text-sm text-gray-400 overflow-x-auto">
             <p>Φ′(θ) = −θ/2 + G(θ)</p>
-            <p>G(θ) = −i w sin(β/2) e^{θw} / (cos(β/2) − i sin(β/2) e^{θw})</p>
+            <p>G(θ) = −i w sin(β/2) e<sup>θw</sup> / (cos(β/2) − i sin(β/2) e<sup>θw</sup>)</p>
             <p>w = √(−i γ̃ / 2)</p>
             <p>Poles: θ_k = (log(−i cot(β/2)) + 2πik) / w</p>
-            <p>Good arcs: Re(e^{iφ}·w) ≤ −ε ⇒ Φ′(θ) ≈ −θ/2</p>
+            <p>Blue arcs: Re(e<sup>iφ</sup>·w) ≤ −ε ⇒ Φ′(θ) ≈ −θ/2</p>
             <p>Argument principle: (1/2πi) ∮ Φ″/Φ′ dθ = N − P (zeros − poles)</p>
           </div>
         )}

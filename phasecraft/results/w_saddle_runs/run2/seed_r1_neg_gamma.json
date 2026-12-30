@@ -10614,7 +10614,7 @@
   ],
   "metadata": {
     "timestamp": "2026-05-25T15:20:41.632223+00:00",
-    "command": "/Users/b/Quandela/phasecraft/w_saddle/__main__.py pipeline --preset r1-neg-gamma --robust-sweep --r 1.0 --dps 80 --plots --plot-overwrite --proof-metadata --enclose-action",
+    "command": "phasecraft/w_saddle/__main__.py pipeline --preset r1-neg-gamma --robust-sweep --r 1.0 --dps 80 --plots --plot-overwrite --proof-metadata --enclose-action",
     "subcommand": "continue",
     "dps": 80,
     "escalate": true,
